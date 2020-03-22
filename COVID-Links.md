@@ -3,6 +3,8 @@
 ## DATA SOURCES
 * WHITE HOUSE page with several [data resources](https://pages.semanticscholar.org/coronavirus-research) including APIs
 * WHO [data resources](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/global-research-on-novel-coronavirus-2019-ncov)
+* COVID-19 repo serving JHU [API on Github](https://github.com/mathdroid/covid-19-api) 
+* Page that scrapes from JHU data and publishes [data in JSON](http://cvapi.zognet.net/)
 * LITCOVID contains link to [data set](https://www.ncbi.nlm.nih.gov/research/coronavirus/) on Covid literature
 * Dimensions page with links to publications, clinical trials [link](https://docs.google.com/spreadsheets/d/1-kTZJZ1GAhJ2m4GAIhw1ZdlgO46JpvX0ZQa232VWRmw/edit#gid=2034285255)
 * Kaggle Day Level [data set](https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset)
