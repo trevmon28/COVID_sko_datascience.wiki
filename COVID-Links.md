@@ -1,6 +1,7 @@
 # Collection of links to support COVID analysis
 
 ## DATA SOURCES
+
 * WHITE HOUSE page with several [data resources](https://pages.semanticscholar.org/coronavirus-research) including APIs
 * WHO [data resources](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/global-research-on-novel-coronavirus-2019-ncov)
 * COVID-19 repo serving JHU [API on Github](https://github.com/mathdroid/covid-19-api) 
@@ -22,8 +23,6 @@
 * Dow Jones Developer API contains services to use news and other [data services](https://developer.dowjones.com/site/global/home/index.gsp)
 * Twitter developer page contains services to access [twitter firehose](https://developer.twitter.com/)
 
-
-
 ## COMPUTING & DATA SCIENCE TOOLS (some offering COVID discounts)
 
 * Splunk free tool for COVID dashboards on [Github](https://github.com/splunk/corona_virus)
@@ -35,8 +34,8 @@
 * High frequency survey and data collection, online panels from Qualtric special [COVID services](shttps://www.qualtrics.com/here-to-help/); WB [survey solutions](http://surveys.worldbank.org/capi)
 * Google developer has services for high frequency data and data augmentation, collection, geo-coding, etc see [developer tools](https://developers.google.com/products/develop)
 
-
 ## ANALYTICAL PRODUCTS
+
 * Johns Hopkins live tracking cases [dashboard](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
 * Bing COVID [Map Tracker](https://www.bing.com/covid)
 * Tableau Global [Dashboard](https://www.tableau.com/covid-19-coronavirus-data-resources) of Cases
@@ -45,12 +44,14 @@
 * Italy mobility monitoring project ISI [first report](https://covid19mm.github.io/in-progress/2020/03/13/first-report-assessment.html) 
 * Country COVID Dashboard for Singapore, 
 * WorldPop report on non-pharmaceutical interventions on containment [report](https://www.worldpop.org/events/COVID_NPI)
-* NY Times [Mobility Analysis of COVID](* NY Times Mobility Analysis )
+* NY Times [mobility analysis ](https://www.nytimes.com/interactive/2020/03/22/world/coronavirus-spread.html?referringSource=articleShare) on how the virus got out
 * Washington Post [Corona Simulator](https://www.washingtonpost.com/graphics/2020/world/corona-simulator/) 
 * Financial Times latest [COVID figures](https://www.ft.com/coronavirus-latest)
+* ESA analysis of air quality over[China](https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-5P/COVID-19_nitrogen_dioxide_over_China)
 
 
 ## GENERAL & COMMENTARY
+
 * WHO: [Information on COVID](https://www.who.int/emergencies/diseases/novel-coronavirus-2019)
 * CDC: [US Centre for Disease Control] (https://www.cdc.gov/coronavirus/index.html)
 * ECDC: European Centre for Disease Control: [COVID Resources](https://www.ecdc.europa.eu/en/novel-coronavirus-china) 
