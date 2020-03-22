@@ -41,7 +41,10 @@
 * LinkedIn Hiring Rate indicator [here](https://www.linkedin.com/posts/guyberger_covid19-activity-6646910155525103616-tN0A/)
 * Harvard Humanitarian Initiative Live COVID Survey Results [dashboard](https://app.powerbi.com/view?r=eyJrIjoiODZjNDhmYjAtZGQ3Zi00MDRlLTllNzctYTRjMmI4MTU5YWUyIiwidCI6IjZmZmEyMmY0LTQ1NjgtNDEwNS1hZDQzLTJlM2FkNDcyNjk1NyIsImMiOjN9)
 * Italy mobility monitoring project ISI [first report](https://covid19mm.github.io/in-progress/2020/03/13/first-report-assessment.html) 
+* Country COVID Dashboard for Singapore, 
 * WorldPop report on non-pharmaceutical interventions on containment [report](https://www.worldpop.org/events/COVID_NPI)
+* NY Times [Mobility Analysis of COVID](* NY Times Mobility Analysis )
+* Washington Post [Corona Simulator](https://www.washingtonpost.com/graphics/2020/world/corona-simulator/) 
 
 
 ## GENERAL & COMMENTARY
@@ -57,4 +60,7 @@
 * Post from Mike Pisa, CED on privacy and surveillance challenges [here](https://www.cgdev.org/blog/covid-19-information-problems-and-digital-surveillance)
 * CrowdTangle feed sources fb Instragram content on [COVID](https://apps.crowdtangle.com/public-hub/covid19)
 * EU expert group member reflects on doing better for COVID with [big data](https://www.linkedin.com/pulse/we-can-do-better-big-data-social-good-should-richard-benjamins/)
+* Mapbox post on 7 best practices for [mapping a pandemic](https://blog.mapbox.com/7-best-practices-for-mapping-a-pandemic-9f203576a132)
+
+
  
