@@ -15,6 +15,12 @@
 * OSM data on [Banks](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dbank), [ATMs](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Datm), [electronic money transfers](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dmoney_transfer): (Particularly important with global economic disruption)
 * Fraym offering free geospatial data for COVID [contact info here](https://www.linkedin.com/feed/update/urn:li:activity:6646424077743513602/)
 * Data Models for COVID 19 Google spreadsheet maintained by path.org 
+* Cubiq mobility data for social good [page](https://www.cuebiq.com/about/data-for-good/) 
+* Mapbox location data, also providing service discounts for [COVID applications](https://www.mapbox.com/?utm_medium=sem&utm_source=google&utm_campaign=sem|google|brand|chko-googlesearch-pr01-mapboxbrand-br.broad-us-landingpage-search&utm_term=brand&utm_content=chko-googlesearch-pr01-mapboxbrand-br.broad-us-landingpage-search&gclid=EAIaIQobChMImJe5pZWv6AIVGGKGCh2OMQTpEAAYASAAEgI_AvD_BwE)
+* Dow Jones Developer API contains services to use news and other [data services](https://developer.dowjones.com/site/global/home/index.gsp)
+* Twitter developer page contains services to access [twitter firehose](https://developer.twitter.com/)
+
+
 
 ## COMPUTING & DATA SCIENCE TOOLS (some offering COVID discounts)
 
@@ -24,6 +30,9 @@
 * Tableau Global Dashboard of Cases
 * Corona Calculator Tool with drop down for countries [link](https://corona-calculator.herokuapp.com/?fbclid=IwAR0fF4jPz1mtsYBFyucSt5njav7RX9Ti-K1L2OiEnZu2ffJ4HbpjEOlRamw)
 * Top 15 R resources on COVID [Towards Data Science](https://towardsdatascience.com/top-5-r-resources-on-covid-19-coronavirus-1d4c8df6d85f)
+* High frequency survey and data collection, online panels from Qualtric special [COVID services](shttps://www.qualtrics.com/here-to-help/); WB [survey solutions](http://surveys.worldbank.org/capi)
+* Google developer has services for high frequency data and data augmentation, collection, geo-coding, etc see [developer tools](https://developers.google.com/products/develop)
+
 
 ## ANALYTICAL PRODUCTS
 * Johns Hopkins live tracking cases [dashboard](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
@@ -31,6 +40,8 @@
 * Tableau Global [Dashboard](https://www.tableau.com/covid-19-coronavirus-data-resources) of Cases
 * LinkedIn Hiring Rate indicator [here](https://www.linkedin.com/posts/guyberger_covid19-activity-6646910155525103616-tN0A/)
 * Harvard Humanitarian Initiative Live COVID Survey Results [dashboard](https://app.powerbi.com/view?r=eyJrIjoiODZjNDhmYjAtZGQ3Zi00MDRlLTllNzctYTRjMmI4MTU5YWUyIiwidCI6IjZmZmEyMmY0LTQ1NjgtNDEwNS1hZDQzLTJlM2FkNDcyNjk1NyIsImMiOjN9)
+* Italy mobility monitoring project ISI [first report](https://covid19mm.github.io/in-progress/2020/03/13/first-report-assessment.html) 
+* WorldPop report on non-pharmaceutical interventions on containment [report](https://www.worldpop.org/events/COVID_NPI)
 
 
 ## GENERAL & COMMENTARY
@@ -45,4 +56,5 @@
 * Feed of posting on COVID in Medium [here](https://medium.com/tag/covid19/latest)
 * Post from Mike Pisa, CED on privacy and surveillance challenges [here](https://www.cgdev.org/blog/covid-19-information-problems-and-digital-surveillance)
 * CrowdTangle feed sources fb Instragram content on [COVID](https://apps.crowdtangle.com/public-hub/covid19)
+* EU expert group member reflects on doing better for COVID with [big data](https://www.linkedin.com/pulse/we-can-do-better-big-data-social-good-should-richard-benjamins/)
  
