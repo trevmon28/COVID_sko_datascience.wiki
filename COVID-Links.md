@@ -45,6 +45,7 @@
 * WorldPop report on non-pharmaceutical interventions on containment [report](https://www.worldpop.org/events/COVID_NPI)
 * NY Times [Mobility Analysis of COVID](* NY Times Mobility Analysis )
 * Washington Post [Corona Simulator](https://www.washingtonpost.com/graphics/2020/world/corona-simulator/) 
+* Financial Times latest [COVID figures](https://www.ft.com/coronavirus-latest)
 
 
 ## GENERAL & COMMENTARY
@@ -61,6 +62,7 @@
 * CrowdTangle feed sources fb Instragram content on [COVID](https://apps.crowdtangle.com/public-hub/covid19)
 * EU expert group member reflects on doing better for COVID with [big data](https://www.linkedin.com/pulse/we-can-do-better-big-data-social-good-should-richard-benjamins/)
 * Mapbox post on 7 best practices for [mapping a pandemic](https://blog.mapbox.com/7-best-practices-for-mapping-a-pandemic-9f203576a132)
+
 
 
  
