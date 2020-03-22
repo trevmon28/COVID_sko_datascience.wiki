@@ -1,0 +1,48 @@
+# Collection of links to support COVID analysis
+
+## DATA SOURCES
+* WHITE HOUSE page with several [data resources](https://pages.semanticscholar.org/coronavirus-research) including APIs
+* WHO [data resources](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/global-research-on-novel-coronavirus-2019-ncov)
+* LITCOVID contains link to [data set](https://www.ncbi.nlm.nih.gov/research/coronavirus/) on Covid literature
+* Dimensions page with links to publications, clinical trials [link](https://docs.google.com/spreadsheets/d/1-kTZJZ1GAhJ2m4GAIhw1ZdlgO46JpvX0ZQa232VWRmw/edit#gid=2034285255)
+* Kaggle Day Level [data set](https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset)
+* Tableau COVID [data hub](https://www.tableau.com/covid-19-coronavirus-data-resources)
+* Johns Hopkins repository of COVID [data resources](https://github.com/CSSEGISandData/COVID-19)
+* GDELT data set of TV [news narratives on COVID](https://blog.gdeltproject.org/a-new-dataset-for-exploring-the-coronavirus-narrative-on-television-news/)
+* OSM Hospitals, clinics and health facilities on OSM [WikiMap](https://wiki.openstreetmap.org/wiki/Key:healthcare)
+* OSM Pharmacies on [osm wiki](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dpharmacy)
+* OSM on [supermarkets](https://wiki.openstreetmap.org/wiki/Tag:shop%3Dsupermarket), [Marketplaces](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dmarketplace), and [convenience stores](https://wiki.openstreetmap.org/wiki/Tag:shop%3Dconvenience)
+* OSM data on [Banks](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dbank), [ATMs](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Datm), [electronic money transfers](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dmoney_transfer): (Particularly important with global economic disruption)
+* Fraym offering free geospatial data for COVID [contact info here](https://www.linkedin.com/feed/update/urn:li:activity:6646424077743513602/)
+* Data Models for COVID 19 Google spreadsheet maintained by path.org 
+
+## COMPUTING & DATA SCIENCE TOOLS (some offering COVID discounts)
+
+* Splunk free tool for COVID dashboards on [Github](https://github.com/splunk/corona_virus)
+* Carto free mapping COVID [services](https://carto.com/blog/carto-free-for-fight-against-coronavirus/)
+* ESRI GIS COVID hub includes [GIS and data ](https://coronavirus-resources.esri.com/?adumkts=industry_solutions&aduse=local_state&aduc=email&adum=list&utm_Source=email&aduca=mi_smart_communities&aduco=coronavirus_hub_resources&adut=950533&adupt=awareness&sf_id=7015x000000iQIAAA2&aducp=operational_second_body_text)
+* Tableau Global Dashboard of Cases
+* Corona Calculator Tool with drop down for countries [link](https://corona-calculator.herokuapp.com/?fbclid=IwAR0fF4jPz1mtsYBFyucSt5njav7RX9Ti-K1L2OiEnZu2ffJ4HbpjEOlRamw)
+* Top 15 R resources on COVID [Towards Data Science](https://towardsdatascience.com/top-5-r-resources-on-covid-19-coronavirus-1d4c8df6d85f)
+
+## ANALYTICAL PRODUCTS
+* Johns Hopkins live tracking cases [dashboard](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
+* Bing COVID [Map Tracker](https://www.bing.com/covid)
+* Tableau Global [Dashboard](https://www.tableau.com/covid-19-coronavirus-data-resources) of Cases
+* LinkedIn Hiring Rate indicator [here](https://www.linkedin.com/posts/guyberger_covid19-activity-6646910155525103616-tN0A/)
+* Harvard Humanitarian Initiative Live COVID Survey Results [dashboard](https://app.powerbi.com/view?r=eyJrIjoiODZjNDhmYjAtZGQ3Zi00MDRlLTllNzctYTRjMmI4MTU5YWUyIiwidCI6IjZmZmEyMmY0LTQ1NjgtNDEwNS1hZDQzLTJlM2FkNDcyNjk1NyIsImMiOjN9)
+
+
+## GENERAL & COMMENTARY
+* WHO: [Information on COVID](https://www.who.int/emergencies/diseases/novel-coronavirus-2019)
+* CDC: [US Centre for Disease Control] (https://www.cdc.gov/coronavirus/index.html)
+* ECDC: European Centre for Disease Control: [COVID Resources](https://www.ecdc.europa.eu/en/novel-coronavirus-china) 
+* Feed of COVID [publications](https://www.meta.org/feed-previews/covid-19/af84352b-285c-4b73-9254-41610da4413b) 
+* PeaceTech Labs Corona VIRUS [toolkit](https://www.peacetechlab.org/coronavirus)
+* Mapping in Times of COVID, post with links to resources, initiatives [link](https://blog.mapillary.com/update/2020/03/19/Mapping_in_the_Times_of_Covid-19_and_How_You_Can_H.html)
+* GovLab call to action on epidemic [data ecosystem](https://medium.com/data-stewards-network/a-call-for-action-813669f32244)
+* Carto teams up on mobile app to monitor conditions [link](https://carto.com/blog/carto-develops-app-against-coronavirus/)
+* Feed of posting on COVID in Medium [here](https://medium.com/tag/covid19/latest)
+* Post from Mike Pisa, CED on privacy and surveillance challenges [here](https://www.cgdev.org/blog/covid-19-information-problems-and-digital-surveillance)
+* CrowdTangle feed sources fb Instragram content on [COVID](https://apps.crowdtangle.com/public-hub/covid19)
+ 
