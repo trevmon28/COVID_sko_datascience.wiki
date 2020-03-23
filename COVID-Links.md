@@ -1,4 +1,4 @@
-# Collection of links to support COVID analysis
+# Collection of links to resources, tools, data, and knowledge to support COVID analysis
 
 ## DATA SOURCES
 
@@ -54,6 +54,7 @@
 * ESA analysis of air quality over[China](https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-5P/COVID-19_nitrogen_dioxide_over_China)
 * HealthMap [COVID dashboard](https://www.healthmap.org/covid-19/)
 * Facebook [Disease Prevention Maps](https://dataforgood.fb.com/tools/disease-prevention-maps/)
+* RS21 [Urban Health Vulnerability Index](https://covid.rs21.io/)
 
 
 ## GENERAL & COMMENTARY
@@ -75,6 +76,3 @@
 * World Bank post summarizes it actions on COVID, including 14 billion [Fast Track Facility](https://blogs.worldbank.org/voices/march-21-2020-end-week-update-focus-covid-19) 
 * BuzzFeed [traffic maps](https://www-buzzfeednews-com.cdn.ampproject.org/c/s/www.buzzfeednews.com/amphtml/peteraldhous/coronavirus-traffic-maps-cities)
 
-
-
- 
