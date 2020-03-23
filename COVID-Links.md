@@ -55,6 +55,7 @@
 * HealthMap [COVID dashboard](https://www.healthmap.org/covid-19/)
 * Facebook [Disease Prevention Maps](https://dataforgood.fb.com/tools/disease-prevention-maps/)
 * RS21 [Urban Health Vulnerability Index](https://covid.rs21.io/)
+* World Bank, FB, Mapbox analysis to optimize [location of testing facilities](https://datapartnership.org/updates/covid19-and-public-private-data-partnerships/?utm_content=buffer8171f&utm_medium=social&utm_source=linkedin.com&utm_campaign=buffer)
 
 
 ## GENERAL & COMMENTARY
@@ -75,4 +76,4 @@
 * Yves-Alexandre posts on whether we can fight COVID without [surveilence ](https://cpg.doc.ic.ac.uk/blog/fighting-covid-19/) 
 * World Bank post summarizes it actions on COVID, including 14 billion [Fast Track Facility](https://blogs.worldbank.org/voices/march-21-2020-end-week-update-focus-covid-19) 
 * BuzzFeed [traffic maps](https://www-buzzfeednews-com.cdn.ampproject.org/c/s/www.buzzfeednews.com/amphtml/peteraldhous/coronavirus-traffic-maps-cities)
-
+* How US states are doing with respect to [social distancing](https://www.nytimes.com/interactive/2020/03/23/opinion/coronavirus-economy-recession.html)
