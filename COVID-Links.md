@@ -51,6 +51,7 @@
 * Financial Times latest [COVID figures](https://www.ft.com/coronavirus-latest)
 * ESA analysis of air quality over[China](https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-5P/COVID-19_nitrogen_dioxide_over_China)
 * HealthMap [COVID dashboard](https://www.healthmap.org/covid-19/)
+* Facebook [Disease Prevention Maps](https://dataforgood.fb.com/tools/disease-prevention-maps/)
 
 
 ## GENERAL & COMMENTARY
