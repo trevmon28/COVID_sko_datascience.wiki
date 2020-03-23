@@ -4,8 +4,10 @@
 
 * WHITE HOUSE page with several [data resources](https://pages.semanticscholar.org/coronavirus-research) including APIs
 * WHO [data resources](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/global-research-on-novel-coronavirus-2019-ncov)
+* Rapid API collection of several [COVID data APIs](https://rapidapi.com/collection/coronavirus-covid-19)
 * COVID-19 repo serving JHU [API on Github](https://github.com/mathdroid/covid-19-api) 
 * Page that scrapes from JHU data and publishes [data in JSON](http://cvapi.zognet.net/)
+* Python COVID api package installs from [JHU data](https://pypi.org/project/covid-data-api/)
 * LITCOVID contains link to [data set](https://www.ncbi.nlm.nih.gov/research/coronavirus/) on Covid literature
 * Dimensions page with links to publications, clinical trials [link](https://docs.google.com/spreadsheets/d/1-kTZJZ1GAhJ2m4GAIhw1ZdlgO46JpvX0ZQa232VWRmw/edit#gid=2034285255)
 * Kaggle Day Level [data set](https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset)
@@ -67,6 +69,7 @@
 * Mapbox post on 7 best practices for [mapping a pandemic](https://blog.mapbox.com/7-best-practices-for-mapping-a-pandemic-9f203576a132)
 * Yves-Alexandre posts on whether we can fight COVID without [surveilence ](https://cpg.doc.ic.ac.uk/blog/fighting-covid-19/) 
 * World Bank post summarizes it actions on COVID, including 14 billion [Fast Track Facility](https://blogs.worldbank.org/voices/march-21-2020-end-week-update-focus-covid-19) 
+* BuzzFeed [traffic maps](https://www-buzzfeednews-com.cdn.ampproject.org/c/s/www.buzzfeednews.com/amphtml/peteraldhous/coronavirus-traffic-maps-cities)
 
 
 
