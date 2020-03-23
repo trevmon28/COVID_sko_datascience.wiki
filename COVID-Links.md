@@ -65,6 +65,7 @@
 * CrowdTangle feed sources fb Instragram content on [COVID](https://apps.crowdtangle.com/public-hub/covid19)
 * EU expert group member reflects on doing better for COVID with [big data](https://www.linkedin.com/pulse/we-can-do-better-big-data-social-good-should-richard-benjamins/)
 * Mapbox post on 7 best practices for [mapping a pandemic](https://blog.mapbox.com/7-best-practices-for-mapping-a-pandemic-9f203576a132)
+* Yves-Alexandre posts on whether we can fight COVID without [surveilence ](https://cpg.doc.ic.ac.uk/blog/fighting-covid-19/) 
 
 
 
