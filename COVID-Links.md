@@ -33,7 +33,7 @@
 * Tableau Global Dashboard of Cases
 * Corona Calculator Tool with drop down for countries [link](https://corona-calculator.herokuapp.com/?fbclid=IwAR0fF4jPz1mtsYBFyucSt5njav7RX9Ti-K1L2OiEnZu2ffJ4HbpjEOlRamw)
 * Top 15 R resources on COVID [Towards Data Science](https://towardsdatascience.com/top-5-r-resources-on-covid-19-coronavirus-1d4c8df6d85f)
-* High frequency survey and data collection, online panels from Qualtric special [COVID services](shttps://www.qualtrics.com/here-to-help/); WB [survey solutions](http://surveys.worldbank.org/capi)
+* High frequency survey and data collection, online panels from Qualtric special [COVID services](shttps://www.qualtrics.com/here-to-help/); WB [survey solutions](http://surveys.worldbank.org/capi); and [mobile app ODK](https://dataforgood.fb.com/tools/disease-prevention-maps/)
 * Google developer has services for high frequency data and data augmentation, collection, geo-coding, etc see [developer tools](https://developers.google.com/products/develop)
 
 ## ANALYTICAL PRODUCTS
