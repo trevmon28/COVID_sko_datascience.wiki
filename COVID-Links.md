@@ -42,7 +42,7 @@
 * LinkedIn Hiring Rate indicator [here](https://www.linkedin.com/posts/guyberger_covid19-activity-6646910155525103616-tN0A/)
 * Harvard Humanitarian Initiative Live COVID Survey Results [dashboard](https://app.powerbi.com/view?r=eyJrIjoiODZjNDhmYjAtZGQ3Zi00MDRlLTllNzctYTRjMmI4MTU5YWUyIiwidCI6IjZmZmEyMmY0LTQ1NjgtNDEwNS1hZDQzLTJlM2FkNDcyNjk1NyIsImMiOjN9)
 * Italy mobility monitoring project ISI [first report](https://covid19mm.github.io/in-progress/2020/03/13/first-report-assessment.html) 
-* Country COVID Dashboard for Singapore, 
+* Country COVID Dashboard for [Singapore](https://co.vid19.sg/) 
 * WorldPop report on non-pharmaceutical interventions on containment [report](https://www.worldpop.org/events/COVID_NPI)
 * NY Times [mobility analysis ](https://www.nytimes.com/interactive/2020/03/22/world/coronavirus-spread.html?referringSource=articleShare) on how the virus got out
 * Washington Post [Corona Simulator](https://www.washingtonpost.com/graphics/2020/world/corona-simulator/) 
