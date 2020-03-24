@@ -57,6 +57,7 @@
 * Facebook [Disease Prevention Maps](https://dataforgood.fb.com/tools/disease-prevention-maps/)
 * RS21 [Urban Health Vulnerability Index](https://covid.rs21.io/)
 * World Bank, FB, Mapbox analysis to optimize [location of testing facilities](https://datapartnership.org/updates/covid19-and-public-private-data-partnerships/?utm_content=buffer8171f&utm_medium=social&utm_source=linkedin.com&utm_campaign=buffer)
+* Predict COVID compares country [spread against Italy](https://predictcovid.com/) 
 
 
 ## GENERAL & COMMENTARY
@@ -81,3 +82,4 @@
 * Kaggle tutorial on topic modeling [text analytics for COVID](https://www.kaggle.com/danielwolffram/topic-modeling-finding-related-articles)
 * Data2x collection of [gender related resources for COVID](https://data2x.org/resource-center/gender-and-data-resources-related-to-covid-19/)
 * Github post with collection of collaborative [COVID projects and resources](https://github.blog/2020-03-23-open-collaboration-on-covid-19/)
+* CoVID tracking project of [US COVID test cases](https://covidtracking.com/)
