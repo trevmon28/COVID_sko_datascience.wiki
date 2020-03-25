@@ -60,6 +60,8 @@
 * Predict COVID compares country [spread against Italy](https://predictcovid.com/) 
 * Dalberg analysis includes COVID behavior, demography traits, and [risk](https://dai-global-digital.com/covid-19-data-analysis-part-1-demography-behavior-and-environment.html) 
 * Mapbox is using telemetry data to [track movements in COVID crisis](https://blog.mapbox.com/movement-changes-around-the-world-from-covid-19-cc79db7e04c7)
+* Preliminary report from Martin-Corral, Pentland, et al on effectiveness [social distancing strategies](https://covid-19-sds.github.io/)
+
 
 
 ## GENERAL & COMMENTARY
