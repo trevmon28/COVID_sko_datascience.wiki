@@ -58,6 +58,8 @@
 * RS21 [Urban Health Vulnerability Index](https://covid.rs21.io/)
 * World Bank, FB, Mapbox analysis to optimize [location of testing facilities](https://datapartnership.org/updates/covid19-and-public-private-data-partnerships/?utm_content=buffer8171f&utm_medium=social&utm_source=linkedin.com&utm_campaign=buffer)
 * Predict COVID compares country [spread against Italy](https://predictcovid.com/) 
+* Dalberg analysis includes COVID behavior, demography traits, and [risk](https://dai-global-digital.com/covid-19-data-analysis-part-1-demography-behavior-and-environment.html) 
+* Mapbox is using telemetry data to [track movements in COVID crisis](https://blog.mapbox.com/movement-changes-around-the-world-from-covid-19-cc79db7e04c7)
 
 
 ## GENERAL & COMMENTARY
@@ -80,7 +82,11 @@
 * BuzzFeed [traffic maps](https://www-buzzfeednews-com.cdn.ampproject.org/c/s/www.buzzfeednews.com/amphtml/peteraldhous/coronavirus-traffic-maps-cities)
 * How US states are doing with respect to [social distancing](https://www.nytimes.com/interactive/2020/03/23/opinion/coronavirus-economy-recession.html)
 * Kaggle tutorial on topic modeling [text analytics for COVID](https://www.kaggle.com/danielwolffram/topic-modeling-finding-related-articles)
+* Rand infectious disease [vulnerability hot spots](https://www.rand.org/pubs/research_reports/RR1605.html)
 * Data2x collection of [gender related resources for COVID](https://data2x.org/resource-center/gender-and-data-resources-related-to-covid-19/)
 * Github post with collection of collaborative [COVID projects and resources](https://github.blog/2020-03-23-open-collaboration-on-covid-19/)
 * CoVID tracking project of [US COVID test cases](https://covidtracking.com/)
 * Blog post from WB on Korean experience to [tackle COVID](https://blogs.worldbank.org/eastasiapacific/koreas-response-covid-19-early-lessons-tackling-pandemic)
+* INFORM GRI is European inter-agency framework tool set for [humanitarian and crisis response](https://drmkc.jrc.ec.europa.eu/inform-index/) 
+
+
