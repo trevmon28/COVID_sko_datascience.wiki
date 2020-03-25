@@ -55,6 +55,7 @@
 * ESA analysis of air quality over[China](https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-5P/COVID-19_nitrogen_dioxide_over_China)
 * HealthMap [COVID dashboard](https://www.healthmap.org/covid-19/)
 * Facebook [Disease Prevention Maps](https://dataforgood.fb.com/tools/disease-prevention-maps/)
+* Safegraph dashboards of foot traffic patterns from [smartphone app data](https://www.safegraph.com/dashboard/covid19-commerce-patterns?utm_source=newsletter&utm_medium=email&utm_campaign=covid_dashboard) 
 * RS21 [Urban Health Vulnerability Index](https://covid.rs21.io/)
 * World Bank, FB, Mapbox analysis to optimize [location of testing facilities](https://datapartnership.org/updates/covid19-and-public-private-data-partnerships/?utm_content=buffer8171f&utm_medium=social&utm_source=linkedin.com&utm_campaign=buffer)
 * Predict COVID compares country [spread against Italy](https://predictcovid.com/) 
