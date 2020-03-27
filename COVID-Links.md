@@ -39,6 +39,7 @@
 * High frequency survey and data collection, online panels from Qualtric special [COVID services](shttps://www.qualtrics.com/here-to-help/); WB [survey solutions](http://surveys.worldbank.org/capi); and [mobile app ODK](https://dataforgood.fb.com/tools/disease-prevention-maps/)
 * Google developer has services for high frequency data and data augmentation, collection, geo-coding, etc see [developer tools](https://developers.google.com/products/develop)
 * World Pop platform to [access demographic data](https://www.portal.worldpop.org/demographics/)
+* Ovio has curated list of [open source software, hardware and data projects combating COVID](https://explore.ovio.org/covid-19/)
 
 ## ANALYTICAL PRODUCTS
 
@@ -47,7 +48,7 @@
 * Tableau Global [Dashboard](https://www.tableau.com/covid-19-coronavirus-data-resources) of Cases
 * LinkedIn Hiring Rate indicator [here](https://www.linkedin.com/posts/guyberger_covid19-activity-6646910155525103616-tN0A/)
 * Harvard Humanitarian Initiative Live COVID Survey Results [dashboard](https://app.powerbi.com/view?r=eyJrIjoiODZjNDhmYjAtZGQ3Zi00MDRlLTllNzctYTRjMmI4MTU5YWUyIiwidCI6IjZmZmEyMmY0LTQ1NjgtNDEwNS1hZDQzLTJlM2FkNDcyNjk1NyIsImMiOjN9)
-* Italy mobility monitoring project ISI [first report](https://covid19mm.github.io/in-progress/2020/03/13/first-report-assessment.html) 
+* Italy mobility monitoring project ISI [first report](https://covid19mm.github.io/in-progress/2020/03/13/first-report-assessment.html) || [Second Report on social mixing](https://covid19mm.github.io/in-progress/2020/03/25/second-report.html)
 * Country COVID Dashboard for [Singapore](https://co.vid19.sg/) 
 * WorldPop report on non-pharmaceutical interventions on containment [report](https://www.worldpop.org/events/COVID_NPI)
 * NY Times [mobility analysis ](https://www.nytimes.com/interactive/2020/03/22/world/coronavirus-spread.html?referringSource=articleShare) on how the virus got out
@@ -62,8 +63,10 @@
 * Predict COVID compares country [spread against Italy](https://predictcovid.com/) 
 * Dalberg analysis includes COVID behavior, demography traits, and [risk](https://dai-global-digital.com/covid-19-data-analysis-part-1-demography-behavior-and-environment.html) 
 * Mapbox is using telemetry data to [track movements in COVID crisis](https://blog.mapbox.com/movement-changes-around-the-world-from-covid-19-cc79db7e04c7)
+* Descartes Lab [mobility analysis of Seatle](https://www-geekwire-com.cdn.ampproject.org/c/s/www.geekwire.com/2020/pandemic-data-mining-underscores-importance-social-distancing-china-seattle/amp/)
 * Preliminary report from Martin-Corral, Pentland, et al on effectiveness [social distancing strategies](https://covid-19-sds.github.io/)
 * UN Global Pulse [mapping of response to COVID applications](https://www.unglobalpulse.org/2020/03/mapping-the-landscape-of-artificial-intelligence-applications-against-covid-19/)
+* CovidCareMap maps [hospital, ICU capacity in US](https://www.covidcaremap.org/maps/us-healthcare-system-capacity/#3.5/38/-96)
 
 
 
@@ -93,5 +96,6 @@
 * CoVID tracking project of [US COVID test cases](https://covidtracking.com/)
 * Blog post from WB on Korean experience to [tackle COVID](https://blogs.worldbank.org/eastasiapacific/koreas-response-covid-19-early-lessons-tackling-pandemic)
 * INFORM GRI is European inter-agency framework tool set for [humanitarian and crisis response](https://drmkc.jrc.ec.europa.eu/inform-index/) 
+* ESA announces [innovation challenge for Space Response to COVID](https://business.esa.int/funding/invitation-to-tender/space-response-to-covid-19-outbreak)
 
 
