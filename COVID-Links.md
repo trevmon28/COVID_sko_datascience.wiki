@@ -38,6 +38,7 @@
 * Top 15 R resources on COVID [Towards Data Science](https://towardsdatascience.com/top-5-r-resources-on-covid-19-coronavirus-1d4c8df6d85f)
 * High frequency survey and data collection, online panels from Qualtric special [COVID services](shttps://www.qualtrics.com/here-to-help/); WB [survey solutions](http://surveys.worldbank.org/capi); and [mobile app ODK](https://dataforgood.fb.com/tools/disease-prevention-maps/)
 * Google developer has services for high frequency data and data augmentation, collection, geo-coding, etc see [developer tools](https://developers.google.com/products/develop)
+* World Pop platform to [access demographic data](https://www.portal.worldpop.org/demographics/)
 
 ## ANALYTICAL PRODUCTS
 
@@ -62,6 +63,7 @@
 * Dalberg analysis includes COVID behavior, demography traits, and [risk](https://dai-global-digital.com/covid-19-data-analysis-part-1-demography-behavior-and-environment.html) 
 * Mapbox is using telemetry data to [track movements in COVID crisis](https://blog.mapbox.com/movement-changes-around-the-world-from-covid-19-cc79db7e04c7)
 * Preliminary report from Martin-Corral, Pentland, et al on effectiveness [social distancing strategies](https://covid-19-sds.github.io/)
+* UN Global Pulse [mapping of response to COVID applications](https://www.unglobalpulse.org/2020/03/mapping-the-landscape-of-artificial-intelligence-applications-against-covid-19/)
 
 
 
