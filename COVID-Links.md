@@ -67,6 +67,7 @@
 * Preliminary report from Martin-Corral, Pentland, et al on effectiveness [social distancing strategies](https://covid-19-sds.github.io/)
 * UN Global Pulse [mapping of response to COVID applications](https://www.unglobalpulse.org/2020/03/mapping-the-landscape-of-artificial-intelligence-applications-against-covid-19/)
 * CovidCareMap maps [hospital, ICU capacity in US](https://www.covidcaremap.org/maps/us-healthcare-system-capacity/#3.5/38/-96)
+* Carto [Italy mobility analysis](https://carto.com/blog/human-mobility-and-spread-of-coronavirus/)
 
 
 
