@@ -5,7 +5,9 @@
 * COVID-19 repo serving JHU [API on Github](https://github.com/mathdroid/covid-19-api) 
 * WHITE HOUSE page with several [data resources](https://pages.semanticscholar.org/coronavirus-research) including APIs
 * WHO [data resources](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/global-research-on-novel-coronavirus-2019-ncov)
-* World Bank Data Hub collection of [data sets for COVID](https://datacatalog.worldbank.org/search?search_api_views_fulltext_op=AND&f%5B0%5D=field_collection_field%3A2026&cid=dec_tt_data_en_ext.) 
+* World Bank Data Hub collection of [data sets for COVID](https://datacatalog.worldbank.org/search?
+search_api_views_fulltext_op=AND&f%5B0%5D=field_collection_field%3A2026&cid=dec_tt_data_en_ext.) 
+* World Bank Data COVID coverage page with [COVID related data sets, indicators, dashboard](http://datatopics.worldbank.org/universal-health-coverage/covid19/)
 * Rapid API collection of several [COVID data APIs](https://rapidapi.com/collection/coronavirus-covid-19)
 * Page that scrapes from JHU data and publishes [data in JSON](http://cvapi.zognet.net/)
 * Python COVID api package installs from [JHU data](https://pypi.org/project/covid-data-api/)
@@ -57,7 +59,6 @@
 * RS21 [Urban Health Vulnerability Index](https://covid.rs21.io/)
 * World Bank, FB, Mapbox analysis to optimize [location of testing facilities](https://datapartnership.org/updates/covid19-and-public-private-data-partnerships/?utm_content=buffer8171f&utm_medium=social&utm_source=linkedin.com&utm_campaign=buffer)
 
-
 ## GENERAL & COMMENTARY
 
 * WHO: [Information on COVID](https://www.who.int/emergencies/diseases/novel-coronavirus-2019)
@@ -79,3 +80,4 @@
 * How US states are doing with respect to [social distancing](https://www.nytimes.com/interactive/2020/03/23/opinion/coronavirus-economy-recession.html)
 * Data2x collection of [gender related resources for COVID](https://data2x.org/resource-center/gender-and-data-resources-related-to-covid-19/)
 * Github post with collection of collaborative [COVID projects and resources](https://github.blog/2020-03-23-open-collaboration-on-covid-19/)
+
