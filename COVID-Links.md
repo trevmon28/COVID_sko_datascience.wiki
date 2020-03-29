@@ -27,6 +27,7 @@
 * Dow Jones Developer API contains services to use news and other [data services](https://developer.dowjones.com/site/global/home/index.gsp)
 * Twitter developer page contains services to access [twitter firehose](https://developer.twitter.com/)
 * European Data Portal COVID [COVID data sets](https://www.europeandataportal.eu/en/highlights/covid-19)
+* Premise economic and situational awareness[Covid-19 Global Impact Study](https://premise.com/covid-19)
 
 ## COMPUTING & DATA SCIENCE TOOLS (some offering COVID discounts)
 
@@ -69,6 +70,8 @@
 * CovidCareMap maps [hospital, ICU capacity in US](https://www.covidcaremap.org/maps/us-healthcare-system-capacity/#3.5/38/-96)
 * Carto [Italy mobility analysis](https://carto.com/blog/human-mobility-and-spread-of-coronavirus/)
 * Cubiq Covid [mobility index](https://www.cuebiq.com/visitation-insights-covid19/?utm_source=covid-outreach&utm_medium=homepage-banner&utm_campaign=covid-19-insights-outreach-2020)
+* Devex Covid
+* Mapbox analysis of [global traffic patterns](https://blog.mapbox.com/movement-changes-around-the-world-from-covid-19-cc79db7e04c7)
 
 
 
@@ -99,5 +102,6 @@
 * Blog post from WB on Korean experience to [tackle COVID](https://blogs.worldbank.org/eastasiapacific/koreas-response-covid-19-early-lessons-tackling-pandemic)
 * INFORM GRI is European inter-agency framework tool set for [humanitarian and crisis response](https://drmkc.jrc.ec.europa.eu/inform-index/) 
 * ESA announces [innovation challenge for Space Response to COVID](https://business.esa.int/funding/invitation-to-tender/space-response-to-covid-19-outbreak)
+* Commentary from the Atlantic on the [inaccuracy of COVID statistics](https://www.theatlantic.com/ideas/archive/2020/03/fog-pandemic/608764/)
 
 
