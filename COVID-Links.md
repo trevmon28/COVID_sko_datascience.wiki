@@ -105,5 +105,6 @@
 * INFORM GRI is European inter-agency framework tool set for [humanitarian and crisis response](https://drmkc.jrc.ec.europa.eu/inform-index/) 
 * ESA announces [innovation challenge for Space Response to COVID](https://business.esa.int/funding/invitation-to-tender/space-response-to-covid-19-outbreak)
 * Commentary from the Atlantic on the [inaccuracy of COVID statistics](https://www.theatlantic.com/ideas/archive/2020/03/fog-pandemic/608764/)
+** Paper by Nuria Oliver on [mobile data and COVID response](https://arxiv.org/ftp/arxiv/papers/2003/2003.12347.pdf)
 
 
