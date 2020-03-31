@@ -57,6 +57,7 @@ search_api_views_fulltext_op=AND&f%5B0%5D=field_collection_field%3A2026&cid=dec_
 * HealthMap [COVID dashboard](https://www.healthmap.org/covid-19/)
 * Facebook [Disease Prevention Maps](https://dataforgood.fb.com/tools/disease-prevention-maps/)
 * RS21 [Urban Health Vulnerability Index](https://covid.rs21.io/)
+* Black Marble uses [satellite nightime lights to monitor changes in economic activity](https://earthobservatory.nasa.gov/images/146481/nighttime-images-capture-change-in-china) 
 * World Bank, FB, Mapbox analysis to optimize [location of testing facilities](https://datapartnership.org/updates/covid19-and-public-private-data-partnerships/?utm_content=buffer8171f&utm_medium=social&utm_source=linkedin.com&utm_campaign=buffer)
 
 ## GENERAL & COMMENTARY
