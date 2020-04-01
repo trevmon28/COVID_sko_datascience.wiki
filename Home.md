@@ -42,6 +42,8 @@ search_api_views_fulltext_op=AND&f%5B0%5D=field_collection_field%3A2026&cid=dec_
 * Top 15 R resources on COVID [Towards Data Science](https://towardsdatascience.com/top-5-r-resources-on-covid-19-coronavirus-1d4c8df6d85f)
 * High frequency survey and data collection, online panels from Qualtric special [COVID services](shttps://www.qualtrics.com/here-to-help/); WB [survey solutions](http://surveys.worldbank.org/capi); and [mobile app ODK](https://dataforgood.fb.com/tools/disease-prevention-maps/)
 * Google developer has services for high frequency data and data augmentation, collection, geo-coding, etc see [developer tools](https://developers.google.com/products/develop)
+* World Pop platform to [access demographic data](https://www.portal.worldpop.org/demographics/)
+* Ovio has curated list of [open source software, hardware and data projects combating COVID](https://explore.ovio.org/covid-19/)
 
 ## ANALYTICAL PRODUCTS
 
@@ -63,6 +65,7 @@ search_api_views_fulltext_op=AND&f%5B0%5D=field_collection_field%3A2026&cid=dec_
 * Black Marble uses [satellite nightime lights to monitor changes in economic activity](https://earthobservatory.nasa.gov/images/146481/nighttime-images-capture-change-in-china) 
 * World Bank, FB, Mapbox analysis to optimize [location of testing facilities](https://datapartnership.org/updates/covid19-and-public-private-data-partnerships/?utm_content=buffer8171f&utm_medium=social&utm_source=linkedin.com&utm_campaign=buffer)
 * Post by Sveta Milusheva on using [mobile phone data to track disease](https://blogs.worldbank.org/impactevaluations/traveling-ease-carrying-disease-using-mobile-phone-data-reduce-malaria-guest-post-sveta-milusheva?deliveryName=DM58160)
+
 
 ## GENERAL & COMMENTARY
 
