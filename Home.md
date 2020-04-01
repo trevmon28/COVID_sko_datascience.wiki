@@ -44,6 +44,7 @@ search_api_views_fulltext_op=AND&f%5B0%5D=field_collection_field%3A2026&cid=dec_
 * Google developer has services for high frequency data and data augmentation, collection, geo-coding, etc see [developer tools](https://developers.google.com/products/develop)
 * World Pop platform to [access demographic data](https://www.portal.worldpop.org/demographics/)
 * Ovio has curated list of [open source software, hardware and data projects combating COVID](https://explore.ovio.org/covid-19/)
+* World Bank blog post reviews available tools for [projecting the trajectory of COVID](https://blogs.worldbank.org/developmenttalk/projecting-trajectory-covid-19-pandemic-review-available-tools)
 
 ## ANALYTICAL PRODUCTS
 
