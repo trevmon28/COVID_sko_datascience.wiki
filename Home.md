@@ -50,7 +50,7 @@ search_api_views_fulltext_op=AND&f%5B0%5D=field_collection_field%3A2026&cid=dec_
 * Tableau Global [Dashboard](https://www.tableau.com/covid-19-coronavirus-data-resources) of Cases
 * LinkedIn Hiring Rate indicator [here](https://www.linkedin.com/posts/guyberger_covid19-activity-6646910155525103616-tN0A/)
 * Harvard Humanitarian Initiative Live COVID Survey Results [dashboard](https://app.powerbi.com/view?r=eyJrIjoiODZjNDhmYjAtZGQ3Zi00MDRlLTllNzctYTRjMmI4MTU5YWUyIiwidCI6IjZmZmEyMmY0LTQ1NjgtNDEwNS1hZDQzLTJlM2FkNDcyNjk1NyIsImMiOjN9)
-* Italy mobility monitoring project ISI [first report](https://covid19mm.github.io/in-progress/2020/03/13/first-report-assessment.html) 
+* Italy mobility monitoring project ISI [first report](https://covid19mm.github.io/in-progress/2020/03/13/first-report-assessment.html) | [Second Report on Social Distancing](https://covid19mm.github.io/in-progress/2020/03/25/second-report.html)
 * Country COVID Dashboard for [Singapore](https://co.vid19.sg/) 
 * WorldPop report on non-pharmaceutical interventions on containment [report](https://www.worldpop.org/events/COVID_NPI)
 * NY Times [mobility analysis ](https://www.nytimes.com/interactive/2020/03/22/world/coronavirus-spread.html?referringSource=articleShare) on how the virus got out
