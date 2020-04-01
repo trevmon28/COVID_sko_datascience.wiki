@@ -62,6 +62,8 @@ search_api_views_fulltext_op=AND&f%5B0%5D=field_collection_field%3A2026&cid=dec_
 * HealthMap [COVID dashboard](https://www.healthmap.org/covid-19/)
 * Facebook [Disease Prevention Maps](https://dataforgood.fb.com/tools/disease-prevention-maps/)
 * RS21 [Urban Health Vulnerability Index](https://covid.rs21.io/)
+* UN Global Pulse [mapping of response to COVID applications](https://www.unglobalpulse.org/2020/03/mapping-the-landscape-of-artificial-intelligence-applications-against-covid-19/)
+* CovidCareMap maps [hospital, ICU capacity in US](https://www.covidcaremap.org/maps/us-healthcare-system-capacity/#3.5/38/-96)
 * Black Marble uses [satellite nightime lights to monitor changes in economic activity](https://earthobservatory.nasa.gov/images/146481/nighttime-images-capture-change-in-china) 
 * World Bank, FB, Mapbox analysis to optimize [location of testing facilities](https://datapartnership.org/updates/covid19-and-public-private-data-partnerships/?utm_content=buffer8171f&utm_medium=social&utm_source=linkedin.com&utm_campaign=buffer)
 * Post by Sveta Milusheva on using [mobile phone data to track disease](https://blogs.worldbank.org/impactevaluations/traveling-ease-carrying-disease-using-mobile-phone-data-reduce-malaria-guest-post-sveta-milusheva?deliveryName=DM58160)
@@ -88,5 +90,8 @@ search_api_views_fulltext_op=AND&f%5B0%5D=field_collection_field%3A2026&cid=dec_
 * How US states are doing with respect to [social distancing](https://www.nytimes.com/interactive/2020/03/23/opinion/coronavirus-economy-recession.html)
 * Data2x collection of [gender related resources for COVID](https://data2x.org/resource-center/gender-and-data-resources-related-to-covid-19/)
 * Github post with collection of collaborative [COVID projects and resources](https://github.blog/2020-03-23-open-collaboration-on-covid-19/)
-
+* CoVID tracking project of [US COVID test cases](https://covidtracking.com/)
+* Blog post from WB on Korean experience to [tackle COVID](https://blogs.worldbank.org/eastasiapacific/koreas-response-covid-19-early-lessons-tackling-pandemic)
+* INFORM GRI is European inter-agency framework tool set for [humanitarian and crisis response](https://drmkc.jrc.ec.europa.eu/inform-index/) 
+* ESA announces [innovation challenge for Space Response to COVID](https://business.esa.int/funding/invitation-to-tender/space-response-to-covid-19-outbreak)
 
