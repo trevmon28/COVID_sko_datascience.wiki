@@ -95,4 +95,5 @@
 * INFORM GRI is European inter-agency framework tool set for [humanitarian and crisis response](https://drmkc.jrc.ec.europa.eu/inform-index/) 
 * ESA announces [innovation challenge for Space Response to COVID](https://business.esa.int/funding/invitation-to-tender/space-response-to-covid-19-outbreak)
 * UN Statistics [COVID-19 response](https://covid-19-response.unstatshub.org/)
+* Harvard Ash Center publishes [good GIS government practices for COVID-19 Response](https://medium.com/covid-19-public-sector-resources/covid-19-response-gis-best-practices-in-local-government-33bdfd5a4da6)
 
