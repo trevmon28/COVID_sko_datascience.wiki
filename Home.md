@@ -46,6 +46,7 @@
 * World Pop platform to [access demographic data](https://www.portal.worldpop.org/demographics/)
 * Ovio has curated list of [open source software, hardware and data projects combating COVID](https://explore.ovio.org/covid-19/)
 * World Bank blog post reviews available tools for [projecting the trajectory of COVID](https://blogs.worldbank.org/developmenttalk/projecting-trajectory-covid-19-pandemic-review-available-tools)
+* Pepp-pt [privacy preserving proximity tracing](https://www.pepp-pt.org/)
 
 ## ANALYTICAL PRODUCTS
 
