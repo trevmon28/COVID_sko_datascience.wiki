@@ -67,6 +67,11 @@
 * Black Marble uses [satellite nightime lights to monitor changes in economic activity](https://earthobservatory.nasa.gov/images/146481/nighttime-images-capture-change-in-china) 
 * World Bank, FB, Mapbox analysis to optimize [location of testing facilities](https://datapartnership.org/updates/covid19-and-public-private-data-partnerships/?utm_content=buffer8171f&utm_medium=social&utm_source=linkedin.com&utm_campaign=buffer)
 * Post by Sveta Milusheva on using [mobile phone data to track disease](https://blogs.worldbank.org/impactevaluations/traveling-ease-carrying-disease-using-mobile-phone-data-reduce-malaria-guest-post-sveta-milusheva?deliveryName=DM58160)
+* CovidCareMap maps [hospital, ICU capacity in US](https://www.covidcaremap.org/maps/us-healthcare-system-capacity/#3.5/38/-96)
+* Carto [Italy mobility analysis](https://carto.com/blog/human-mobility-and-spread-of-coronavirus/)
+* Cubiq Covid [mobility index](https://www.cuebiq.com/visitation-insights-covid19/?utm_source=covid-outreach&utm_medium=homepage-banner&utm_campaign=covid-19-insights-outreach-2020)
+* Mapbox analysis of [global traffic patterns](https://blog.mapbox.com/movement-changes-around-the-world-from-covid-19-cc79db7e04c7)
+* Google [Community Mobility Reports tool](https://www.google.com/covid19/mobility/)
 
 
 ## GENERAL & COMMENTARY
