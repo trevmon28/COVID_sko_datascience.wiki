@@ -110,5 +110,6 @@
 * ESA announces [innovation challenge for Space Response to COVID](https://business.esa.int/funding/invitation-to-tender/space-response-to-covid-19-outbreak)
 * UN Statistics [COVID-19 response](https://covid-19-response.unstatshub.org/)
 * Harvard Ash Center publishes [good GIS government practices for COVID-19 Response](https://medium.com/covid-19-public-sector-resources/covid-19-response-gis-best-practices-in-local-government-33bdfd5a4da6)
+* Spatial Agent [knowledge repository on covid](http://spatialagent.org/COVID19/)
 * OECD-OPCI open contribution [spreadsheet with Government solutions to COVID](https://docs.google.com/spreadsheets/d/1dg8RBuTpzyL0Ag7IQ_FIYZaN6Rltc0T7x6ppj7MuNDo/edit#gid=0)
 
