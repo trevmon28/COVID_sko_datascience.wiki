@@ -73,9 +73,8 @@
 * CovidCareMap maps [hospital, ICU capacity in US](https://www.covidcaremap.org/maps/us-healthcare-system-capacity/#3.5/38/-96)
 * Carto [Italy mobility analysis](https://carto.com/blog/human-mobility-and-spread-of-coronavirus/)
 * Cubiq Covid [mobility index](https://www.cuebiq.com/visitation-insights-covid19/?utm_source=covid-outreach&utm_medium=homepage-banner&utm_campaign=covid-19-insights-outreach-2020)
-* Devex Covid
 * Mapbox analysis of [global traffic patterns](https://blog.mapbox.com/movement-changes-around-the-world-from-covid-19-cc79db7e04c7)
-
+* Google [Community Mobility Reports tool](https://www.google.com/covid19/mobility/)
 
 
 ## GENERAL & COMMENTARY
