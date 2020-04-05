@@ -76,7 +76,6 @@
 * Mapbox analysis of [global traffic patterns](https://blog.mapbox.com/movement-changes-around-the-world-from-covid-19-cc79db7e04c7)
 * Google [Community Mobility Reports tool](https://www.google.com/covid19/mobility/)
 
-
 ## GENERAL & COMMENTARY
 
 * WHO: [Information on COVID](https://www.who.int/emergencies/diseases/novel-coronavirus-2019)
