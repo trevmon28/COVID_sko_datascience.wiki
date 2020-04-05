@@ -32,6 +32,8 @@
 * Dow Jones Developer API contains services to use news and other [data services](https://developer.dowjones.com/site/global/home/index.gsp)
 * Twitter developer page contains services to access [twitter firehose](https://developer.twitter.com/)
 * European Data Portal COVID [COVID data sets](https://www.europeandataportal.eu/en/highlights/covid-19)
+* Our world in data Corona Virus [testing source data](https://ourworldindata.org/coronavirus-testing-source-data)
+* Covid tracking project [lists major APIs](https://covidtracking.com/api)
 
 ## COMPUTING & DATA SCIENCE TOOLS (some offering COVID discounts)
 
@@ -51,6 +53,7 @@
 ## ANALYTICAL PRODUCTS
 
 * Johns Hopkins live tracking cases [dashboard](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
+* University of Chicago Spatial Data Center [COVID-19 state tracking](https://geodacenter.github.io/covid/)
 * Bing COVID [Map Tracker](https://www.bing.com/covid)
 * Tableau Global [Dashboard](https://www.tableau.com/covid-19-coronavirus-data-resources) of Cases
 * LinkedIn Hiring Rate indicator [here](https://www.linkedin.com/posts/guyberger_covid19-activity-6646910155525103616-tN0A/)
@@ -81,6 +84,8 @@
 * Cubiq Covid [mobility index](https://www.cuebiq.com/visitation-insights-covid19/?utm_source=covid-outreach&utm_medium=homepage-banner&utm_campaign=covid-19-insights-outreach-2020)
 * Mapbox analysis of [global traffic patterns](https://blog.mapbox.com/movement-changes-around-the-world-from-covid-19-cc79db7e04c7)
 * Google [Community Mobility Reports tool](https://www.google.com/covid19/mobility/)
+* Worldometer [COVID-19 tracking dashboard](https://www.worldometers.info/coronavirus/#countries)
+* IHME tracks [hospital beds, ventilators and more](https://covid19.healthdata.org/)
 
 
 ## GENERAL & COMMENTARY
@@ -112,4 +117,6 @@
 * Harvard Ash Center publishes [good GIS government practices for COVID-19 Response](https://medium.com/covid-19-public-sector-resources/covid-19-response-gis-best-practices-in-local-government-33bdfd5a4da6)
 * Spatial Agent [knowledge repository on covid](http://spatialagent.org/COVID19/)
 * OECD-OPCI open contribution [spreadsheet with Government solutions to COVID](https://docs.google.com/spreadsheets/d/1dg8RBuTpzyL0Ag7IQ_FIYZaN6Rltc0T7x6ppj7MuNDo/edit#gid=0)
+* ESA sentinal launches [Covid19 custom script contest](https://www.linkedin.com/posts/caubrecht_custom-script-contest-covid-19-edition-activity-6652319639718150144-oogc/)
+
 
