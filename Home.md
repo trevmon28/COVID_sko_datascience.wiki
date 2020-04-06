@@ -49,6 +49,7 @@
 * Ovio has curated list of [open source software, hardware and data projects combating COVID](https://explore.ovio.org/covid-19/)
 * World Bank blog post reviews available tools for [projecting the trajectory of COVID](https://blogs.worldbank.org/developmenttalk/projecting-trajectory-covid-19-pandemic-review-available-tools)
 * Pepp-pt [privacy preserving proximity tracing](https://www.pepp-pt.org/)
+* Python pip install [covid-19 tools](https://pypi.org/project/cord-19-tools/)
 
 ## ANALYTICAL PRODUCTS
 
@@ -86,6 +87,7 @@
 * Google [Community Mobility Reports tool](https://www.google.com/covid19/mobility/)
 * Worldometer [COVID-19 tracking dashboard](https://www.worldometers.info/coronavirus/#countries)
 * IHME tracks [hospital beds, ventilators and more](https://covid19.healthdata.org/)
+* Swiss dashboard with [cases, fatalities and resource indices](https://covid.visium.ch/)
 
 
 ## GENERAL & COMMENTARY
