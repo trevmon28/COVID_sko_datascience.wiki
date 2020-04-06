@@ -121,3 +121,4 @@
 * OECD-OPCI open contribution [spreadsheet with Government solutions to COVID](https://docs.google.com/spreadsheets/d/1dg8RBuTpzyL0Ag7IQ_FIYZaN6Rltc0T7x6ppj7MuNDo/edit#gid=0)
 * ESA sentinal launches [Covid19 custom script contest](https://www.linkedin.com/posts/caubrecht_custom-script-contest-covid-19-edition-activity-6652319639718150144-oogc/)
 * Post on Location Analytics [post-Covid19 agenda for readiness for next pandemic](https://carto.com/blog/location-analytics-a-roadmap-to-post-covid19/)
+* World Bank blog post offers review of available [tools for projecting trajectory of Covid19](https://blogs.worldbank.org/developmenttalk/projecting-trajectory-covid-19-pandemic-review-available-tools?cid=dec_tt_research_en_ext)
