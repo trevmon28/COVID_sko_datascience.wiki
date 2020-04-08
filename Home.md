@@ -35,7 +35,7 @@
 * Our world in data Corona Virus [testing source data](https://ourworldindata.org/coronavirus-testing-source-data)
 * Covid tracking project [lists major APIs](https://covidtracking.com/api)
 * GDELT [COVID19 geographic news data set](https://blog.gdeltproject.org/announcing-a-massive-new-geographic-news-database-of-the-locations-mentioned-in-covid-19-news-coverage/)
-* Facebook Data for Good [disease prevention and mobility maps](https://about.fb.com/news/2020/04/data-for-good/amp/)
+* Facebook Data for Good [disease prevention and connectedness maps](https://about.fb.com/news/2020/04/data-for-good/amp/)
 
 ## COMPUTING & DATA SCIENCE TOOLS (some offering COVID discounts)
 
