@@ -34,6 +34,8 @@
 * European Data Portal COVID [COVID data sets](https://www.europeandataportal.eu/en/highlights/covid-19)
 * Our world in data Corona Virus [testing source data](https://ourworldindata.org/coronavirus-testing-source-data)
 * Covid tracking project [lists major APIs](https://covidtracking.com/api)
+* GDELT [COVID19 geographic news data set](https://blog.gdeltproject.org/announcing-a-massive-new-geographic-news-database-of-the-locations-mentioned-in-covid-19-news-coverage/)
+* Facebook Data for Good [disease prevention and mobility maps](https://about.fb.com/news/2020/04/data-for-good/amp/)
 
 ## COMPUTING & DATA SCIENCE TOOLS (some offering COVID discounts)
 
@@ -50,6 +52,7 @@
 * World Bank blog post reviews available tools for [projecting the trajectory of COVID](https://blogs.worldbank.org/developmenttalk/projecting-trajectory-covid-19-pandemic-review-available-tools)
 * Pepp-pt [privacy preserving proximity tracing](https://www.pepp-pt.org/)
 * Python pip install [covid-19 tools](https://pypi.org/project/cord-19-tools/)
+* FB three tool for COVID19, [including survey](https://about.fb.com/news/2020/04/data-for-good/amp/)
 
 ## ANALYTICAL PRODUCTS
 
@@ -88,6 +91,8 @@
 * Worldometer [COVID-19 tracking dashboard](https://www.worldometers.info/coronavirus/#countries)
 * IHME tracks [hospital beds, ventilators and more](https://covid19.healthdata.org/)
 * Swiss dashboard with [cases, fatalities and resource indices](https://covid.visium.ch/)
+* Carto dashboard [report for United States](https://carto.com/blog/location-data-streams-in-fight-against-covid19/)
+* GDELT Big Query [COVID geographic news](https://blog-gdeltproject-org.cdn.ampproject.org/c/s/blog.gdeltproject.org/one-click-mapping-of-covid-19-news-coverage-with-bigquery-carto/amp/)
 
 
 ## GENERAL & COMMENTARY
