@@ -39,6 +39,7 @@
 
 ## COMPUTING & DATA SCIENCE TOOLS (some offering COVID discounts)
 
+* Flowminder COVID19 [resources for mobile analytics](https://covid19.flowminder.org/)
 * Splunk free tool for COVID dashboards on [Github](https://github.com/splunk/corona_virus)
 * Carto free mapping COVID [services](https://carto.com/blog/carto-free-for-fight-against-coronavirus/)
 * ESRI GIS COVID hub includes [GIS and data ](https://coronavirus-resources.esri.com/?adumkts=industry_solutions&aduse=local_state&aduc=email&adum=list&utm_Source=email&aduca=mi_smart_communities&aduco=coronavirus_hub_resources&adut=950533&adupt=awareness&sf_id=7015x000000iQIAAA2&aducp=operational_second_body_text)
