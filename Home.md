@@ -93,6 +93,7 @@
 * Swiss dashboard with [cases, fatalities and resource indices](https://covid.visium.ch/)
 * Carto dashboard [report for United States](https://carto.com/blog/location-data-streams-in-fight-against-covid19/)
 * GDELT Big Query [COVID geographic news](https://blog-gdeltproject-org.cdn.ampproject.org/c/s/blog.gdeltproject.org/one-click-mapping-of-covid-19-news-coverage-with-bigquery-carto/amp/)
+* USC Melody Lab report on [COVID19 related twitter sentiment](https://usc-melady.github.io/COVID-19-Tweet-Analysis/index.html) 
 
 
 ## GENERAL & COMMENTARY
