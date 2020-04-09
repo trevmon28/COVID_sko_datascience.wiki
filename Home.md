@@ -134,3 +134,4 @@
 * DataPop Alliance Global South [strategic response action plan for COVID19](https://www.linkedin.com/pulse/data-pop-alliance-covid-19-global-south-response-letouz%25C3%25A9-phd/?trackingId=KZDXArdxSs%2BLs4LxIV4mIQ%3D%3D)
 * World Bank blog post on using [mobile phone surveys for understanding COVID19 impact](https://blogs.worldbank.org/impactevaluations/mobile-phone-surveys-understanding-covid-19-impacts-part-i-sampling-and-mode)
 * Paris21 Policy Brief on [COVID19 response for National Statistical Systems](https://paris21.org/news-center/news/New-Policy-Brief-COVID-19)
+* World Bank policy brief on [two tests to support faster COVID19 economic recovery](http://documents.worldbank.org/curated/en/766471586360658318/How-Two-Tests-Can-Help-Contain-COVID-19-and-Revive-the-Economy)
