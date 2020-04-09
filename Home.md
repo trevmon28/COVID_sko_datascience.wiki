@@ -54,6 +54,7 @@
 * Pepp-pt [privacy preserving proximity tracing](https://www.pepp-pt.org/)
 * Python pip install [covid-19 tools](https://pypi.org/project/cord-19-tools/)
 * FB three tool for COVID19, [including survey](https://about.fb.com/news/2020/04/data-for-good/amp/)
+* Kaggle python notebook with COVID19 relevant [feature engineering methods](https://www.kaggle.com/uvinetz/week-2-submission)
 
 ## ANALYTICAL PRODUCTS
 
@@ -130,3 +131,6 @@
 * Post on Location Analytics [post-Covid19 agenda for readiness for next pandemic](https://carto.com/blog/location-analytics-a-roadmap-to-post-covid19/)
 * World Bank blog post offers review of available [tools for projecting trajectory of Covid19](https://blogs.worldbank.org/developmenttalk/projecting-trajectory-covid-19-pandemic-review-available-tools?cid=dec_tt_research_en_ext)
 * GSMA COVID19 [privacy guidelines](https://www.gsma.com/publicpolicy/resources/covid-19-privacy-guidelines)
+* DataPop Alliance Global South [strategic response action plan for COVID19](https://www.linkedin.com/pulse/data-pop-alliance-covid-19-global-south-response-letouz%25C3%25A9-phd/?trackingId=KZDXArdxSs%2BLs4LxIV4mIQ%3D%3D)
+* World Bank blog post on using [mobile phone surveys for understanding COVID19 impact](https://blogs.worldbank.org/impactevaluations/mobile-phone-surveys-understanding-covid-19-impacts-part-i-sampling-and-mode)
+* Paris21 Policy Brief on [COVID19 response for National Statistical Systems](https://paris21.org/news-center/news/New-Policy-Brief-COVID-19)
