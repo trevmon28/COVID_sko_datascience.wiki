@@ -135,3 +135,4 @@
 * World Bank blog post on using [mobile phone surveys for understanding COVID19 impact](https://blogs.worldbank.org/impactevaluations/mobile-phone-surveys-understanding-covid-19-impacts-part-i-sampling-and-mode)
 * Paris21 Policy Brief on [COVID19 response for National Statistical Systems](https://paris21.org/news-center/news/New-Policy-Brief-COVID-19)
 * World Bank policy brief on [two tests to support faster COVID19 economic recovery](http://documents.worldbank.org/curated/en/766471586360658318/How-Two-Tests-Can-Help-Contain-COVID-19-and-Revive-the-Economy)
+* Olivier Blanchard talk on how to [respond to COVID19 economic recovery](https://www.youtube.com/watch?v=9jSyhtYq_ME&feature=youtu.be)
