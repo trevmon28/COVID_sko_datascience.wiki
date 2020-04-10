@@ -97,6 +97,7 @@
 * GDELT Big Query [COVID geographic news](https://blog-gdeltproject-org.cdn.ampproject.org/c/s/blog.gdeltproject.org/one-click-mapping-of-covid-19-news-coverage-with-bigquery-carto/amp/)
 * USC Melody Lab report on [COVID19 related twitter sentiment](https://usc-melady.github.io/COVID-19-Tweet-Analysis/index.html) 
 * COVID19 South Africa [vulnerability indicators](https://sarva.saeon.ac.za/covid-19/) 
+* COVID [Community Vulnerability Index](https://www.linkedin.com/posts/tichakunda-mangono-9b911a18_the-covid-19-community-vulnerability-index-activity-6654013673956265984-XD9E/)
 
 ## GENERAL & COMMENTARY
 
