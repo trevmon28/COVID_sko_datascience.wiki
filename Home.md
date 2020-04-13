@@ -37,8 +37,9 @@
 * GDELT [COVID19 geographic news data set](https://blog.gdeltproject.org/announcing-a-massive-new-geographic-news-database-of-the-locations-mentioned-in-covid-19-news-coverage/)
 * Facebook Data for Good [disease prevention and connectedness maps](https://about.fb.com/news/2020/04/data-for-good/amp/)
 
-## COMPUTING & DATA SCIENCE TOOLS (some offering COVID discounts)
+## COMPUTING & DATA SCIENCE TOOLS, SERVICES (some offering COVID discounts)
 
+* List of software vendors providing [COVID19 pro-bono services](https://docs.google.com/spreadsheets/d/1UDogvfuysxFL2tAzokLIwwwzCkQP30L_SRsL2cKE-p8/htmlview)
 * Flowminder COVID19 [resources for mobile analytics](https://covid19.flowminder.org/)
 * Splunk free tool for COVID dashboards on [Github](https://github.com/splunk/corona_virus)
 * Carto free mapping COVID [services](https://carto.com/blog/carto-free-for-fight-against-coronavirus/)
@@ -98,6 +99,8 @@
 * USC Melody Lab report on [COVID19 related twitter sentiment](https://usc-melady.github.io/COVID-19-Tweet-Analysis/index.html) 
 * COVID19 South Africa [vulnerability indicators](https://sarva.saeon.ac.za/covid-19/) 
 * COVID [Community Vulnerability Index](https://precisionforcovid.org/)
+* Kaggle [forecasting project with Notebook](https://www.kaggle.com/rohanrao/covid-19-w2-lgb-mad/notebook)
+* HDX [dashboard](https://data.humdata.org/event/covid-19)
 
 ## GENERAL & COMMENTARY
 
@@ -138,3 +141,9 @@
 * World Bank policy brief on [two tests to support faster COVID19 economic recovery](http://documents.worldbank.org/curated/en/766471586360658318/How-Two-Tests-Can-Help-Contain-COVID-19-and-Revive-the-Economy)
 * Olivier Blanchard talk on how to [respond to COVID19 economic recovery](https://www.youtube.com/watch?v=9jSyhtYq_ME&feature=youtu.be)
 * Google DeepMind [response to COVID19](https://www.zdnet.com/article/google-deepminds-effort-on-covid-19-coronavirus-rests-on-the-shoulders-of-giants/)
+* World Bank report the [Economy in the time of COVID19](https://openknowledge.worldbank.org/handle/10986/33555)
+* Fraym post on using local data to [optimize messaging channels for COVID19](https://fraym.io/covid_comms_data/)
+* COVID [impact survey}(https://www.covid-impact.org/)
+* Lean In report on Corona Virus is [financial crisis for women](https://leanin-org.cdn.ampproject.org/c/s/leanin.org/article/the-coronavirus-is-a-financial-crisis-for-women?amp=1)
+* Apple and Google Partner on [contact tracing technology](https://www.blog.google/inside-google/company-announcements/apple-and-google-partner-covid-19-contact-tracing-technology/?)
+* Financial Times [big data and the privacy challenge](https://amp-ft-com.cdn.ampproject.org/c/s/amp.ft.com/content/7cfad020-78c4-11ea-9840-1b8019d9a987)
