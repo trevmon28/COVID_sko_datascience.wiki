@@ -147,3 +147,4 @@
 * Lean In report on Corona Virus is [financial crisis for women](https://leanin-org.cdn.ampproject.org/c/s/leanin.org/article/the-coronavirus-is-a-financial-crisis-for-women?amp=1)
 * Apple and Google Partner on [contact tracing technology](https://www.blog.google/inside-google/company-announcements/apple-and-google-partner-covid-19-contact-tracing-technology/?)
 * Financial Times [big data and the privacy challenge](https://amp-ft-com.cdn.ampproject.org/c/s/amp.ft.com/content/7cfad020-78c4-11ea-9840-1b8019d9a987)
+* Vox summary of [major COVID19 response plans](https://www.vox.com/2020/4/10/21215494/coronavirus-plans-social-distancing-economy-recession-depression-unemployment)
