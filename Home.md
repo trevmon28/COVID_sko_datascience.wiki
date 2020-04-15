@@ -151,3 +151,4 @@
 * Vox summary of [major COVID19 response plans](https://www.vox.com/2020/4/10/21215494/coronavirus-plans-social-distancing-economy-recession-depression-unemployment)
 * Build for [COVID19 Global Hackathon](https://covidglobalhackathon.com/)
 * NESTA guide on [crowdsourcing ideas for COVID19](https://www.nesta.org.uk/blog/crowdsourcing-ideas-combat-covid-19/?utm_source=Nesta+Weekly+Newsletter&utm_campaign=e99dadbc15-EMAIL_CAMPAIGN_2020_04_13_12_01&utm_medium=email&utm_term=0_d17364114d-e99dadbc15-182056957)
+* COVID19 [Business Pivot Challenge](https://www.openideo.com/challenge-briefs/covid-19-business-pivot-challenge?utm_source=email&utm_medium=oi%2Bmailchimp&utm_campaign=covid%2Bbizpivot%2Bbrief)
