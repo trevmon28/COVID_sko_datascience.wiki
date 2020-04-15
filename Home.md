@@ -39,7 +39,10 @@
 
 ## COMPUTING & DATA SCIENCE TOOLS, SERVICES (some offering COVID discounts)
 
-* List of software vendors providing [COVID19 pro-bono services](https://docs.google.com/spreadsheets/d/1UDogvfuysxFL2tAzokLIwwwzCkQP30L_SRsL2cKE-p8/htmlview)
+* List of software vendors providing [COVID19 pro-bono services(https://docs.google.com/spreadsheets/d/1UDogvfuysxFL2tAzokLIwwwzCkQP30L_SRsL2cKE-p8/htmlview)
+* AWS cloud [high performance computing credits for COVID](https://aws.amazon.com/hpc/consortium/)
+* Google [cloud credits for COVID research](https://edu.google.com/programs/credits/research/?modal_active=none)
+* Xcede [high performance computing consortium for COVID](https://www.xsede.org/covid19-hpc-consortium)
 * Flowminder COVID19 [resources for mobile analytics](https://covid19.flowminder.org/)
 * Splunk free tool for COVID dashboards on [Github](https://github.com/splunk/corona_virus)
 * Carto free mapping COVID [services](https://carto.com/blog/carto-free-for-fight-against-coronavirus/)
