@@ -43,6 +43,7 @@
 * List of software vendors providing [COVID19 pro-bono services](https://docs.google.com/spreadsheets/d/1UDogvfuysxFL2tAzokLIwwwzCkQP30L_SRsL2cKE-p8/htmlview)
 * AWS cloud [high performance computing credits for COVID](https://aws.amazon.com/hpc/consortium/)
 * Google [cloud credits for COVID research](https://edu.google.com/programs/credits/research/?modal_active=none)
+* Decartes lab offers [free services for COVID Research](https://medium.com/descarteslabs-team/apply-for-our-impact-science-program-and-get-your-hands-on-the-worlds-data-af355f8d11c0)
 * Xcede [high performance computing consortium for COVID](https://www.xsede.org/covid19-hpc-consortium)
 * Flowminder COVID19 [resources for mobile analytics](https://covid19.flowminder.org/)
 * Splunk free tool for COVID dashboards on [Github](https://github.com/splunk/corona_virus)
