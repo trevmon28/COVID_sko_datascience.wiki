@@ -105,6 +105,7 @@
 * Kaggle [forecasting project with Notebook](https://www.kaggle.com/rohanrao/covid-19-w2-lgb-mad/notebook)
 * HDX [dashboard](https://data.humdata.org/event/covid-19)
 * WEF COVID action [platform has a few solution tracks](https://www.weforum.org/platforms/covid-action-platform)
+* FAO food security [monitoring tool of tweets and text](https://datalab.review.fao.org/)
 
 ## GENERAL & COMMENTARY
 
