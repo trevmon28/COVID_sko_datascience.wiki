@@ -108,6 +108,7 @@
 * HDX [dashboard](https://data.humdata.org/event/covid-19)
 * WEF COVID action [platform has a few solution tracks](https://www.weforum.org/platforms/covid-action-platform)
 * FAO food security [monitoring tool of tweets and text](https://datalab.review.fao.org/)
+* DataPop Alliance [Covid19 Observatory](https://datapopalliance.org/c19observatory/)
 
 ## GENERAL & COMMENTARY
 
