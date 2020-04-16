@@ -39,7 +39,7 @@
 
 ## COMPUTING & DATA SCIENCE TOOLS, SERVICES (some offering COVID discounts)
 
-* List of software vendors providing [COVID19 pro-bono services(https://docs.google.com/spreadsheets/d/1UDogvfuysxFL2tAzokLIwwwzCkQP30L_SRsL2cKE-p8/htmlview)
+* List of software vendors providing [COVID19 pro-bono services](https://docs.google.com/spreadsheets/d/1UDogvfuysxFL2tAzokLIwwwzCkQP30L_SRsL2cKE-p8/htmlview)
 * AWS cloud [high performance computing credits for COVID](https://aws.amazon.com/hpc/consortium/)
 * Google [cloud credits for COVID research](https://edu.google.com/programs/credits/research/?modal_active=none)
 * Xcede [high performance computing consortium for COVID](https://www.xsede.org/covid19-hpc-consortium)
@@ -156,3 +156,4 @@
 * NESTA guide on [crowdsourcing ideas for COVID19](https://www.nesta.org.uk/blog/crowdsourcing-ideas-combat-covid-19/?utm_source=Nesta+Weekly+Newsletter&utm_campaign=e99dadbc15-EMAIL_CAMPAIGN_2020_04_13_12_01&utm_medium=email&utm_term=0_d17364114d-e99dadbc15-182056957)
 * COVID19 [Business Pivot Challenge](https://www.openideo.com/challenge-briefs/covid-19-business-pivot-challenge?utm_source=email&utm_medium=oi%2Bmailchimp&utm_campaign=covid%2Bbizpivot%2Bbrief)
 * Govlab post on [mapping health, economic neeeds for COVID response and recovery](https://medium.com/data-policy/mapping-how-data-can-help-address-covid19-a7be2e631aec)
+* Global AI Ethics Consortium [note on COVID](https://ieai.mcts.tum.de/global-ai-ethics-consortium/)
