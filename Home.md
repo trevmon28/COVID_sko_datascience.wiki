@@ -8,6 +8,7 @@
 * World Bank Data Hub collection of [data sets for COVID](https://datacatalog.worldbank.org/search?search_api_views_fulltext_op=AND&f%5B0%5D=field_collection_field%3A2026&cid=dec_tt_data_en_ext) 
 * World Bank Data COVID coverage page with [COVID related data sets, indicators, dashboard](http://datatopics.worldbank.org/universal-health-coverage/covid19/)
 * Covid Data Exchange is a public-private [repository of data sets to combat COVID-19](https://www.covid19-dataexchange.org/)
+* Kaggle [curated data set contributions](https://www.kaggle.com/covid-19-contributions)
 * ncov2019 data set from [Institute of Health Metrics and evaluation](https://github.com/beoutbreakprepared/nCoV2019)
 * Rapid API collection of several [COVID data APIs](https://rapidapi.com/collection/coronavirus-covid-19)
 * Humanitarian Data Exchange (HDX) [Covid-19 data catalog](https://data.humdata.org/event/covid-19)
