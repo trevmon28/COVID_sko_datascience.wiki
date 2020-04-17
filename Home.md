@@ -2,12 +2,15 @@
 
 ## DATA SOURCES
 
+* World Bank Covid19 [indicators of interest for baseline](https://datacatalog.worldbank.org/search?search_api_views_fulltext_op=AND&f%5B0%5D=field_collection_field%3A2026)
 * COVID-19 repo serving JHU [API on Github](https://github.com/mathdroid/covid-19-api) 
 * WHITE HOUSE page with several [data resources](https://pages.semanticscholar.org/coronavirus-research) including APIs
 * WHO [data resources](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/global-research-on-novel-coronavirus-2019-ncov)
 * World Bank Data Hub collection of [data sets for COVID](https://datacatalog.worldbank.org/search?search_api_views_fulltext_op=AND&f%5B0%5D=field_collection_field%3A2026&cid=dec_tt_data_en_ext) 
 * World Bank Data COVID coverage page with [COVID related data sets, indicators, dashboard](http://datatopics.worldbank.org/universal-health-coverage/covid19/)
+* AIDR Artificial Intelligence for Digital Response [includes Twitter coverage map](http://aidr.qcri.org/)
 * Covid Data Exchange is a public-private [repository of data sets to combat COVID-19](https://www.covid19-dataexchange.org/)
+* ACAPS COVID19 [Government Measures data sets](https://data.humdata.org/dataset/acaps-covid19-government-measures-dataset)
 * Kaggle [curated data set contributions](https://www.kaggle.com/covid-19-contributions)
 * ncov2019 data set from [Institute of Health Metrics and evaluation](https://github.com/beoutbreakprepared/nCoV2019)
 * Rapid API collection of several [COVID data APIs](https://rapidapi.com/collection/coronavirus-covid-19)
@@ -109,6 +112,7 @@
 * WEF COVID action [platform has a few solution tracks](https://www.weforum.org/platforms/covid-action-platform)
 * FAO food security [monitoring tool of tweets and text](https://datalab.review.fao.org/)
 * DataPop Alliance [Covid19 Observatory](https://datapopalliance.org/c19observatory/)
+* MIT C19observatory in [collaboration with World Bank](https://c19observatory.mit.edu/)
 
 ## GENERAL & COMMENTARY
 
@@ -156,7 +160,7 @@
 * Apple and Google Partner on [contact tracing technology](https://www.blog.google/inside-google/company-announcements/apple-and-google-partner-covid-19-contact-tracing-technology/?)
 * Financial Times [big data and the privacy challenge](https://amp-ft-com.cdn.ampproject.org/c/s/amp.ft.com/content/7cfad020-78c4-11ea-9840-1b8019d9a987)
 * Vox summary of [major COVID19 response plans](https://www.vox.com/2020/4/10/21215494/coronavirus-plans-social-distancing-economy-recession-depression-unemployment)
-* Build for [COVID19 Global Hackathon](https://covidglobalhackathon.com/)
+* Hackclub build for [COVID19 Global Hackathon](https://covidglobalhackathon.com/)
 * NESTA guide on [crowdsourcing ideas for COVID19](https://www.nesta.org.uk/blog/crowdsourcing-ideas-combat-covid-19/?utm_source=Nesta+Weekly+Newsletter&utm_campaign=e99dadbc15-EMAIL_CAMPAIGN_2020_04_13_12_01&utm_medium=email&utm_term=0_d17364114d-e99dadbc15-182056957)
 * COVID19 [Business Pivot Challenge](https://www.openideo.com/challenge-briefs/covid-19-business-pivot-challenge?utm_source=email&utm_medium=oi%2Bmailchimp&utm_campaign=covid%2Bbizpivot%2Bbrief)
 * Govlab post on [mapping health, economic neeeds for COVID response and recovery](https://medium.com/data-policy/mapping-how-data-can-help-address-covid19-a7be2e631aec)
