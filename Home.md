@@ -113,6 +113,7 @@
 * FAO food security [monitoring tool of tweets and text](https://datalab.review.fao.org/)
 * DataPop Alliance [Covid19 Observatory](https://datapopalliance.org/c19observatory/)
 * MIT C19observatory in [collaboration with World Bank](https://c19observatory.mit.edu/)
+* Kaggle tool to curate [latest research papers on COVID19](https://covid19primer.com/dashboard)
 
 ## GENERAL & COMMENTARY
 
