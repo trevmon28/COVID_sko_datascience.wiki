@@ -165,3 +165,4 @@
 * COVID19 [Business Pivot Challenge](https://www.openideo.com/challenge-briefs/covid-19-business-pivot-challenge?utm_source=email&utm_medium=oi%2Bmailchimp&utm_campaign=covid%2Bbizpivot%2Bbrief)
 * Govlab post on [mapping health, economic neeeds for COVID response and recovery](https://medium.com/data-policy/mapping-how-data-can-help-address-covid19-a7be2e631aec)
 * Global AI Ethics Consortium [note on COVID](https://ieai.mcts.tum.de/global-ai-ethics-consortium/)
+* UN Innovation Network [collection of COVID Response initiatives](https://drive.google.com/file/d/1andWztlz4o2qBtC8gGuMUEsL6pB1LSCP/view)
