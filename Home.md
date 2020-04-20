@@ -118,6 +118,7 @@
 * Unacast [social distancing scorecard](https://www.unacast.com/covid19/social-distancing-scoreboard)
 * Apple [Mobility Trends Report](https://www.apple.com/covid19/mobility)
 * WorldPop [population and road network modelling for COVID19 strategies](https://www.nature.com/articles/s41598-018-22969-4)
+* BRCK Moja [COVID19 dashboard of African countries](https://covid19.brck.com/)
 
 ## GENERAL & COMMENTARY
 
