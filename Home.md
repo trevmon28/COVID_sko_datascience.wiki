@@ -167,3 +167,4 @@
 * Govlab post on [mapping health, economic neeeds for COVID response and recovery](https://medium.com/data-policy/mapping-how-data-can-help-address-covid19-a7be2e631aec)
 * Global AI Ethics Consortium [note on COVID](https://ieai.mcts.tum.de/global-ai-ethics-consortium/)
 * UN Innovation Network [collection of COVID Response initiatives](https://drive.google.com/file/d/1andWztlz4o2qBtC8gGuMUEsL6pB1LSCP/view)
+* Marc Andreeson's post on [its time to build for COVID19 response](https://a16z.com/2020/04/18/its-time-to-build/)
