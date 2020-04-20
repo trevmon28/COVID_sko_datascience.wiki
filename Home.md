@@ -173,3 +173,4 @@
 * Global AI Ethics Consortium [note on COVID](https://ieai.mcts.tum.de/global-ai-ethics-consortium/)
 * UN Innovation Network [collection of COVID Response initiatives](https://drive.google.com/file/d/1andWztlz4o2qBtC8gGuMUEsL6pB1LSCP/view)
 * Marc Andreeson's post on [its time to build for COVID19 response](https://a16z.com/2020/04/18/its-time-to-build/)
+* Data-Smart [solutions gallery on government Covid19 dashboards](https://datasmart.ash.harvard.edu/civic-analytics-network/solutions-search?f%5B0%5D=issue_areas%3A64&f%5B1%5D=visualization_type%3ADashboard)
