@@ -115,6 +115,7 @@
 * DataPop Alliance [Covid19 Observatory](https://datapopalliance.org/c19observatory/)
 * MIT C19observatory in [collaboration with World Bank](https://c19observatory.mit.edu/)
 * Kaggle tool to curate [latest research papers on COVID19](https://covid19primer.com/dashboard)
+* Unacast [social distancing scorecard](https://www.unacast.com/covid19/social-distancing-scoreboard)
 
 ## GENERAL & COMMENTARY
 
