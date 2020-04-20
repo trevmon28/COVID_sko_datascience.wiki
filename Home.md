@@ -116,6 +116,7 @@
 * MIT C19observatory in [collaboration with World Bank](https://c19observatory.mit.edu/)
 * Kaggle tool to curate [latest research papers on COVID19](https://covid19primer.com/dashboard)
 * Unacast [social distancing scorecard](https://www.unacast.com/covid19/social-distancing-scoreboard)
+* Apple [Mobility Trends Report](https://www.apple.com/covid19/mobility)
 
 ## GENERAL & COMMENTARY
 
