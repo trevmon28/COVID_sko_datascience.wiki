@@ -174,3 +174,4 @@
 * UN Innovation Network [collection of COVID Response initiatives](https://drive.google.com/file/d/1andWztlz4o2qBtC8gGuMUEsL6pB1LSCP/view)
 * Marc Andreeson's post on [its time to build for COVID19 response](https://a16z.com/2020/04/18/its-time-to-build/)
 * Data-Smart [solutions gallery on government Covid19 dashboards](https://datasmart.ash.harvard.edu/civic-analytics-network/solutions-search?f%5B0%5D=issue_areas%3A64&f%5B1%5D=visualization_type%3ADashboard)
+* Zuckerberg commentary on where [we go with data post COVID19](https://www-washingtonpost-com.cdn.ampproject.org/c/s/www.washingtonpost.com/opinions/2020/04/20/how-data-can-aid-fight-against-covid-19/?outputType=amp)
