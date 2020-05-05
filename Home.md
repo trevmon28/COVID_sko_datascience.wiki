@@ -66,6 +66,7 @@
 * Kaggle python notebook with COVID19 relevant [feature engineering methods](https://www.kaggle.com/uvinetz/week-2-submission)
 * Open Source code from DJ Patil project for [COVID19 vulnerability/preparedeness forecasting](https://github.com/HopkinsIDD/COVIDScenarioPipeline)
 * AWS machine [learning search for COVID19](https://aws.amazon.com/blogs/publicsector/aws-launches-machine-learning-enabled-search-capabilities-covid-19-dataset/)
+* NLU tool by google to [search scientific COVID literature](https://ai.googleblog.com/2020/05/an-nlu-powered-tool-to-explore-covid-19.html?m=1)
 
 ## ANALYTICAL PRODUCTS
 
