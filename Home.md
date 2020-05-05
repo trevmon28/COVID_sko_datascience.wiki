@@ -121,7 +121,7 @@
 * WorldPop [population and road network modelling for COVID19 strategies](https://www.nature.com/articles/s41598-018-22969-4)
 * BRCK Moja [COVID19 dashboard of African countries](https://covid19.brck.com/)
 * Arxiv paper on [social distancing strategies](https://arxiv.org/abs/2004.07052)
-
+* Ghana office of statistics use of [mobile data to inform COVID19 policy actions](https://statsghana.gov.gh/gsspublications.php?category=MTkwMDE4MjI2Ny4xMDg=/webstats/90r897632o)
 ## GENERAL & COMMENTARY
 
 * WHO: [Information on COVID](https://www.who.int/emergencies/diseases/novel-coronavirus-2019)
