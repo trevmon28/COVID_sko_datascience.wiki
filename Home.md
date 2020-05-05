@@ -184,3 +184,4 @@
 * Positive Deviants approach toward [informing COVID preparedness strategies](https://medium.com/@dppd/positive-deviance-a-data-powered-approach-to-the-covid-19-response-aced5277099f)
 *UMD and Facebook partner to [collect COVID symptom data](https://today.umd.edu/articles/maryland-experts-facebook-partner-gather-global-covid-19-symptom-data-8d57d9ca-03f2-4bf6-be7a-4c337f690264)
 * GRID3 [response to Covid in Africa](https://grid3.org/news/african-govts-utilise-grid3-data-in-response-to-covid-19)
+* Experts Action Plan from [Georgetown for policy response](https://gumc.georgetown.edu/news-release/top-global-health-experts-release-action-plan-covid-19-a-global-pandemic-demands-a-global-response/)
