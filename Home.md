@@ -182,3 +182,4 @@
 * Zuckerberg commentary on where [we go with data post COVID19](https://www-washingtonpost-com.cdn.ampproject.org/c/s/www.washingtonpost.com/opinions/2020/04/20/how-data-can-aid-fight-against-covid-19/?outputType=amp)
 * How digital health data [from devices can help monitor COVID19](https://www.washingtonpost.com/opinions/2020/04/10/how-digital-data-collection-can-help-track-covid-19-cases-real-time/?_gl=1*rw28zh*_ga*NGN5Sy1Da2N6NEl4WEFJZlFUOVBHUTlOU2VyVkJjQkZ6d29LLVM4X0s3NXd0akthQ3NUMDBLREpPS2ZTT0hwQw)
 * Positive Deviants approach toward [informing COVID preparedness strategies](https://medium.com/@dppd/positive-deviance-a-data-powered-approach-to-the-covid-19-response-aced5277099f)
+*UMD and Facebook partner to [collect COVID symptom data](https://today.umd.edu/articles/maryland-experts-facebook-partner-gather-global-covid-19-symptom-data-8d57d9ca-03f2-4bf6-be7a-4c337f690264)
