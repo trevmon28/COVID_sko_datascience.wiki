@@ -180,3 +180,4 @@
 * Data-Smart [solutions gallery on government Covid19 dashboards](https://datasmart.ash.harvard.edu/civic-analytics-network/solutions-search?f%5B0%5D=issue_areas%3A64&f%5B1%5D=visualization_type%3ADashboard)
 * Zuckerberg commentary on where [we go with data post COVID19](https://www-washingtonpost-com.cdn.ampproject.org/c/s/www.washingtonpost.com/opinions/2020/04/20/how-data-can-aid-fight-against-covid-19/?outputType=amp)
 * How digital health data [from devices can help monitor COVID19](https://www.washingtonpost.com/opinions/2020/04/10/how-digital-data-collection-can-help-track-covid-19-cases-real-time/?_gl=1*rw28zh*_ga*NGN5Sy1Da2N6NEl4WEFJZlFUOVBHUTlOU2VyVkJjQkZ6d29LLVM4X0s3NXd0akthQ3NUMDBLREpPS2ZTT0hwQw)
+* Positive Deviants approach toward [informing COVID preparedness strategies](https://medium.com/@dppd/positive-deviance-a-data-powered-approach-to-the-covid-19-response-aced5277099f)
