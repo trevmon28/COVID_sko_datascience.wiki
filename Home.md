@@ -74,6 +74,7 @@
 * Carto [colab notebook to create visuals](https://colab.research.google.com/drive/19vITLUZTwN14l0FR30azPjnu4ZxP87Mr)
 * World Bank repo from [DIME for developing COVID mobility indicators](https://github.com/worldbank/covid-mobile-data)
 * World Bank [development partnerships repository of mobility data notebooks](https://datapartnership.org/updates/understanding-mobility-during-social-distancing/) 
+* Spatial [coverage and characteristics of mobility data providers](https://tab.worldbank.org/#/site/WBG/views/Mobilitydataproviders/Bycountry?:iid=1)
 
 ## ANALYTICAL PRODUCTS
 
