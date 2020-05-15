@@ -11,6 +11,7 @@
 * AIDR Artificial Intelligence for Digital Response [includes Twitter coverage map](http://aidr.qcri.org/)
 * Covid Data Exchange is a public-private [repository of data sets to combat COVID-19](https://www.covid19-dataexchange.org/)
 * ACAPS COVID19 [Government Measures data sets](https://data.humdata.org/dataset/acaps-covid19-government-measures-dataset)
+* Healthsites data [healthsites.io](https://healthsites.io/)
 * Kaggle [curated data set contributions](https://www.kaggle.com/covid-19-contributions)
 * ncov2019 data set from [Institute of Health Metrics and evaluation](https://github.com/beoutbreakprepared/nCoV2019)
 * Rapid API collection of several [COVID data APIs](https://rapidapi.com/collection/coronavirus-covid-19)
@@ -40,6 +41,8 @@
 * Covid tracking project [lists major APIs](https://covidtracking.com/api)
 * GDELT [COVID19 geographic news data set](https://blog.gdeltproject.org/announcing-a-massive-new-geographic-news-database-of-the-locations-mentioned-in-covid-19-news-coverage/)
 * Facebook Data for Good [disease prevention and connectedness maps](https://about.fb.com/news/2020/04/data-for-good/amp/)
+* SHRUG [Covid19 data set for India](http://www.devdatalab.org/covid)
+* Enigma [small business data for COVID](https://www.enigma.com/covid-19)
 
 ## COMPUTING & DATA SCIENCE TOOLS, SERVICES (some offering COVID discounts)
 
@@ -67,6 +70,8 @@
 * Open Source code from DJ Patil project for [COVID19 vulnerability/preparedeness forecasting](https://github.com/HopkinsIDD/COVIDScenarioPipeline)
 * AWS machine [learning search for COVID19](https://aws.amazon.com/blogs/publicsector/aws-launches-machine-learning-enabled-search-capabilities-covid-19-dataset/)
 * NLU tool by google to [search scientific COVID literature](https://ai.googleblog.com/2020/05/an-nlu-powered-tool-to-explore-covid-19.html?m=1)
+* Corona [Data Scraper from Carto](https://coronadatascraper.com/)
+* Carto [colab notebook to create visuals](https://colab.research.google.com/drive/19vITLUZTwN14l0FR30azPjnu4ZxP87Mr)
 
 ## ANALYTICAL PRODUCTS
 
