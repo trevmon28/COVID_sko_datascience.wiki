@@ -73,7 +73,7 @@
 * Corona [Data Scraper from Carto](https://coronadatascraper.com/)
 * Carto [colab notebook to create visuals](https://colab.research.google.com/drive/19vITLUZTwN14l0FR30azPjnu4ZxP87Mr)
 * World Bank repo from [DIME for developing COVID mobility indicators](https://github.com/worldbank/covid-mobile-data)
-* World Bank [development partnerships repository of mobility data notebooks](https://tab.worldbank.org/#/site/WBG/workbooks/11177/views) 
+* World Bank [development partnerships repository of mobility data notebooks](https://datapartnership.org/updates/understanding-mobility-during-social-distancing/) 
 
 ## ANALYTICAL PRODUCTS
 
