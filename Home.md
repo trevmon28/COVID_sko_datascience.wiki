@@ -194,3 +194,4 @@
 * GRID3 [response to Covid in Africa](https://grid3.org/news/african-govts-utilise-grid3-data-in-response-to-covid-19)
 * Experts Action Plan from [Georgetown for policy response](https://gumc.georgetown.edu/news-release/top-global-health-experts-release-action-plan-covid-19-a-global-pandemic-demands-a-global-response/)
 * MIT's project [safe-map weekly plan](https://docs.google.com/document/d/1anyoy0_49FjIHrguvQtwUemkAOYFDVRhSv4pPi0fXLE/mobilebasic#)
+* Mary Meeker [Corona Virus report on industry implications](https://www.axios.com/mary-meeker-coronavirus-trends-report-0690fc96-294f-47e6-9c57-573f829a6d7c.html]
