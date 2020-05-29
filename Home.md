@@ -196,3 +196,4 @@
 * MIT's project [safe-map weekly plan](https://docs.google.com/document/d/1anyoy0_49FjIHrguvQtwUemkAOYFDVRhSv4pPi0fXLE/mobilebasic#)
 * Mary Meeker [Corona Virus report on industry implications](https://www.axios.com/mary-meeker-coronavirus-trends-report-0690fc96-294f-47e6-9c57-573f829a6d7c.html)
 * Yale study on [whether Low Income countries impose the same lockdown criteria](https://som.yale.edu/sites/default/files/mushifiq-howell-v2.pdf)
+* Decide Health effort [Comparing COVID models](https://decidehealth.world/CMCC)
