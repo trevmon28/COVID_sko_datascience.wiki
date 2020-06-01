@@ -197,3 +197,4 @@
 * Mary Meeker [Corona Virus report on industry implications](https://www.axios.com/mary-meeker-coronavirus-trends-report-0690fc96-294f-47e6-9c57-573f829a6d7c.html)
 * Yale study on [whether Low Income countries impose the same lockdown criteria](https://som.yale.edu/sites/default/files/mushifiq-howell-v2.pdf)
 * Decide Health effort [Comparing COVID models](https://decidehealth.world/CMCC)
+* Allen Institute for AI [COVID19 Research Challenge](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge)
