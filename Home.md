@@ -133,6 +133,7 @@
 * Ghana office of statistics use of [mobile data to inform COVID19 policy actions](https://statsghana.gov.gh/gsspublications.php?category=MTkwMDE4MjI2Ny4xMDg=/webstats/90r897632o)
 * Oxford [Corona virus response tool](https://www.bsg.ox.ac.uk/research/research-projects/coronavirus-government-response-tracker)
 * Fraym [vulnerability maps in off-grid solar sector](https://fraym.io/impact_of_covid19_planning/?utm_source=socialpost&utm_medium=socialpost&utm_campaign=socialpost)
+* Facebook COVID [survey uses population data for post-stratification](https://covid-survey.dataforgood.fb.com/survey_and_map_data.html) 
 
 ## GENERAL & COMMENTARY
 
