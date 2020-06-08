@@ -43,6 +43,7 @@
 * Facebook Data for Good [disease prevention and connectedness maps](https://about.fb.com/news/2020/04/data-for-good/amp/)
 * SHRUG [Covid19 data set for India](http://www.devdatalab.org/covid)
 * Enigma [small business data for COVID](https://www.enigma.com/covid-19)
+* COVID-Q [dataset of questions about COVID](https://madewithml.com/projects/1236/covid-q-a-dataset-of-1690-questions-about-covid-19/)
 
 ## COMPUTING & DATA SCIENCE TOOLS, SERVICES (some offering COVID discounts)
 
