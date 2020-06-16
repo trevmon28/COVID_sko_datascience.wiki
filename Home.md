@@ -135,6 +135,7 @@
 * Oxford [Corona virus response tool](https://www.bsg.ox.ac.uk/research/research-projects/coronavirus-government-response-tracker)
 * Fraym [vulnerability maps in off-grid solar sector](https://fraym.io/impact_of_covid19_planning/?utm_source=socialpost&utm_medium=socialpost&utm_campaign=socialpost)
 * Facebook COVID [survey uses population data for post-stratification](https://covid-survey.dataforgood.fb.com/survey_and_map_data.html) 
+* European Space Agency [Rapid Action on Covid and EO](https://race.esa.int/) 
 
 ## GENERAL & COMMENTARY
 
