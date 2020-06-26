@@ -207,3 +207,4 @@
 * Harvard Data Science Review [special issue on COVID](https://hdsr.mitpress.mit.edu/specialissue1)
 * Fraym post on decision to [open its data](https://www.wbdynamics.com/covid-19-underscores-need-for-data-philanthropy/?utm_source=socialpost&utm_medium=socialpost&utm_campaign=socialpost)
 * Govlab [Data4Covid19 Hub](https://data4covid19.org/)
+* Covid analysis using [smartphone GPS data from World Bank](https://blogs.worldbank.org/sustainablecities/poor-people-respond-differently-stay-home-orders-heres-what-data-says) 
