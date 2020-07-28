@@ -138,7 +138,8 @@
 * European Space Agency [Rapid Action on Covid and EO](https://race.esa.int/) 
 * Alibaba Covid19 [Global Economic Pandemic Tracker](https://www.luohanacademy.com/PET) 
 * Economic Tracker [Rav Chetty dashboard](https://www.tracktherecovery.org/)
-
+* World Bank [Agent-based model for COVID](https://github.com/worldbank/covid19-agent-based-model)
+ 
 ## GENERAL & COMMENTARY
 
 * WHO: [Information on COVID](https://www.who.int/emergencies/diseases/novel-coronavirus-2019)
