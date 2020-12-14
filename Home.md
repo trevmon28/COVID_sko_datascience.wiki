@@ -81,6 +81,7 @@
 
 * Johns Hopkins live tracking cases [dashboard](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
 * University of Chicago Spatial Data Center [COVID-19 state tracking](https://geodacenter.github.io/covid/)
+* World Bank [Covid-19 High Frequency dashboard](https://www.worldbank.org/en/data/interactive/2020/11/11/covid-19-high-frequency-monitoring-dashboard)
 * Bing COVID [Map Tracker](https://www.bing.com/covid)
 * Tableau Global [Dashboard](https://www.tableau.com/covid-19-coronavirus-data-resources) of Cases
 * LinkedIn Hiring Rate indicator [here](https://www.linkedin.com/posts/guyberger_covid19-activity-6646910155525103616-tN0A/)
