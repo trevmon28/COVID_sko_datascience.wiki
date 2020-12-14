@@ -1,4 +1,4 @@
-# Collection of links to (un-vetted) resources, tools, data, and knowledge to support COVID analysis
+# Collection of links to resources, tools, data, and knowledge to support COVID-19 tracking, analysis
 
 ## DATA SOURCES
 
