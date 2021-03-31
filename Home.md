@@ -3,6 +3,7 @@
 ## DATA SOURCES
 
 * World Bank Covid19 [indicators of interest for baseline](https://datacatalog.worldbank.org/search?search_api_views_fulltext_op=AND&f%5B0%5D=field_collection_field%3A2026)
+* Google Cloud [Covid19 open data](https://github.com/GoogleCloudPlatform/covid-19-open-data)
 * COVID-19 repo serving JHU [API on Github](https://github.com/mathdroid/covid-19-api) 
 * WHITE HOUSE page with several [data resources](https://pages.semanticscholar.org/coronavirus-research) including APIs
 * WHO [data resources](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/global-research-on-novel-coronavirus-2019-ncov)
